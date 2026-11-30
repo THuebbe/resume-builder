@@ -126,6 +126,10 @@ Customers are described by type, never named. Add or change facts via `skills/up
   three years (conservative). Not his main line. Has sold a couple of SEW-EURODRIVE units. Early on,
   sized Leeson and Toshiba drives. Example: VFDs for a 25 HP and a 50 HP pump motor. [verified — Tobi, 11-25-2026] Write "sized and sold VFDs" — never
   "drives specialist."
+- F-TECH-11 Pneumatics: specifies FRLs, valves, cylinders and more; can calculate air flow needs from
+  application requirements; company specialists handle heavy engineering or check his work. Brands sold:
+  Numatics, Festo, Clippard, Fabco, Hyvair, StarCyl, Pneumatic C&C, Polyconn, Vacuforce, SMC, CKD,
+  Norgren and others. [verified — Tobi, 11-29-2026] Write "specify" and "size"; never "pneumatics engineer."
 - F-TECH-10 Motion controllers / servos. [confirm — asked 11-25-2026, not answered]
 - F-TECH-05 Chillers: "maybe indirectly." [confirm — do not claim until he names what he supplied]
 - F-TECH-06 Electrical connectors, wire and cable, relays. [confirm — no evidence; treated as a gap]

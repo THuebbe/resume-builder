@@ -20,6 +20,9 @@ reviewed: 11-24-2026. Used by `skills/go-no-go.md`.
   and is taking on leadership on his own. Score roles higher when they have a visible promotion path.
 
 ## Strong preferences
+- **Brand matters.** Tobi won't chase a manufacturer whose products he dislikes selling (SEW-EURODRIVE,
+  declined 11-29-2026). Ask how he rates the brand at go/no-go.
+- **Room to move up** weighs as heavily as starting pay (SEW declined partly for limited advancement).
 - **Remote or remote-capable** roles score higher (long-term plans favor location independence).
 - **Commute:** in-person roles within ~50 miles of West Branch, IA (ZIP 52358).
 - **Travel:** regional day travel and occasional overnights are fine. Flag anything 50%+ with

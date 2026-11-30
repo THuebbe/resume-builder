@@ -10,3 +10,7 @@
 
 ## Status
 - Awaiting Tobi's approval of the PDF. Not sent anywhere.
+
+## Closed 11-29-2026 — not applied
+Tobi's reasons: pay range on the low end for him, little room to move up, and SEW is one of his least
+favorite brands to sell from the distributor side. The resume passed every check; the pipeline worked.
