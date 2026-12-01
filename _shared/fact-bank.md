@@ -141,6 +141,8 @@ Customers are described by type, never named. Add or change facts via `skills/up
 - F-TOOL-04 Fusion 360: parts, assemblies, sheet metal with flat patterns, drawing packages. Self-taught. [verified]
 - F-TOOL-05 3D printing (designed and printed replacement parts). [verified]
 - F-TOOL-06 Microsoft 365 / Outlook / Copilot. [verified]
+- F-TOOL-09 Uses the company's annual forecasting dashboard: sales and GP by account, prior year vs.
+  current year, with a next-year forecast entered per account. [verified — Tobi showed it 11-25-2026]
 - F-TOOL-07 Self-taught JavaScript, React, Next.js, TypeScript; builds and deploys web apps
   (Supabase, Vercel). [verified]
 - F-TOOL-08 ESP32 hardware projects (touchscreen guest-WiFi QR display; water level monitor). [verified]

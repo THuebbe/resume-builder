@@ -20,6 +20,8 @@ reviewed: 11-24-2026. Used by `skills/go-no-go.md`.
   and is taking on leadership on his own. Score roles higher when they have a visible promotion path.
 
 ## Strong preferences
+- **Postings Tobi sends are pre-screened** for company and brand interest (Tobi, 12-01-2026). Skip the
+  brand question for those.
 - **Brand matters.** Tobi won't chase a manufacturer whose products he dislikes selling (SEW-EURODRIVE,
   declined 11-29-2026). Ask how he rates the brand at go/no-go.
 - **Room to move up** weighs as heavily as starting pay (SEW declined partly for limited advancement).
