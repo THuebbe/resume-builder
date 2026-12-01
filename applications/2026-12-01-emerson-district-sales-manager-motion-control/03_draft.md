@@ -1,4 +1,4 @@
-# 03 Draft — Emerson, District Sales Manager - Motion Control - MN & IA
+# 03 Draft — Emerson, District Sales Manager - Motion Control - MN & IA (revised after stage 04)
 
 === PAGE 1 ===
 
@@ -6,13 +6,13 @@ TOBI HUEBBE
 West Branch, IA | 319-499-2608
 thuebbe08@gmail.com | linkedin.com/in/tobi-huebbe
 
-TECHNICAL SALES PROFESSIONAL | PNEUMATICS, FLUID POWER AND FACTORY AUTOMATION
+TECHNICAL SALES PROFESSIONAL | PNEUMATICS, FLUID POWER AND POWER TRANSMISSION
 
 PROFESSIONAL SUMMARY
-Technical sales professional with 10 years in outside sales and 15 years with Standard Bearings, a power transmission, fluid power and automation distributor. Manages about 75 active accounts across food processing, steel, mining, municipal and fabrication plants in southeast Iowa, and increased territory sales 35% in the last year to about $3 million. Specifies pneumatic systems from FRLs to valves and cylinders, and opens accounts through prospecting and plant-floor problem solving.
+Technical sales professional with 10 years in outside sales and 15 years with Standard Bearings, a power transmission and fluid power distributor. Manages about 75 active accounts across food processing, steel, mining, municipal and fabrication plants in southeast Iowa, and increased territory sales 35% in the last year. Opens accounts through prospecting and plant-floor problem solving, then grows them through audits, capital projects and equipment redesigns.
 
 AREAS OF EXPERTISE
-Pneumatics and Fluid Power | FRLs, Valves and Cylinders | Air Flow Sizing | Territory Development | Factory Automation Components | New Customer Acquisition | Power Transmission | CRM (Epicor P21) | Channel and Distributor Partnerships | Sales Pipeline and Forecasting | Customer Relationships | OEM and MRO Sales | Technical Troubleshooting | Variable Frequency Drives (VFD) | Rep Mentoring
+Pneumatic Motion Control | Pneumatics and Fluid Power | FRLs, Valves and Cylinders | Air Flow Sizing | Territory Development | New Customer Acquisition | Power Transmission | CRM (Epicor P21) | Distributor and Manufacturer Coordination | Sales Pipeline and Forecasting | Customer Relationships | OEM and MRO Sales | Technical Troubleshooting | Variable Frequency Drives (VFD) | Rep Mentoring
 
 CAREER HIGHLIGHTS
 Territory growth: Grew territory sales from under $500,000 in 2016 to about $3 million. Accounts opened through personal prospecting now produce about 75% of sales and grew 53% in the last 12 months.
