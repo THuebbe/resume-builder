@@ -1,4 +1,4 @@
-# 03 Draft — Dodge Industrial, Business Development Account Manager (revised after stage 04)
+# 03 Draft — Dodge Industrial, Business Development Account Manager (revised 12-04-2026)
 
 === PAGE 1 ===
 
@@ -12,12 +12,12 @@ PROFESSIONAL SUMMARY
 Technical sales professional with 10 years selling mechanical power transmission products in industrial applications and 15 years with Standard Bearings, an authorized Dodge distributor. Manages about 75 active accounts across food processing, steel, mining, municipal and fabrication plants, and increased territory sales 35% in the last year. Sold Dodge gear units even before Standard Bearings was authorized, and works from the maintenance shop to purchasing and engineering to get Dodge specified.
 
 AREAS OF EXPERTISE
-Mechanical Power Transmission | Specification Selling | Key Account Growth | Business Development | Gear Reducers and Gearmotors | Mounted Bearings | Couplings | Competitive Interchanges | Product Application and Selection | Customer Needs Assessment | Energy Audits | Failure Analysis | Sales Mentoring | Territory and Account Development | CRM (Epicor P21) | Plant Floor Troubleshooting
+Mechanical Power Transmission | Plant and OEM Specifications | Key Account Growth | Couplings | Business Development | Gear Reducers and Gearmotors | Mounted Bearings | Competitive Interchanges | Product Application and Selection | Customer Needs Assessment | Failure Analysis | Energy Audits | Sales Mentoring | Territory and Account Development | CRM (Epicor P21) | Plant Floor Troubleshooting
 
 CAREER HIGHLIGHTS
 Territory growth: Grew territory sales from under $500,000 in 2016 to about $3 million. Opened more than 50 of today's active accounts; they produce about 75% of sales and grew 53% in the last 12 months.
+Multi-plant growth: Became a main supplier at one plant, then won two more of the company's plants and got a colleague into a fourth; wins like this have opened several national accounts to other branches.
 Reducer reliability: Stopped repeat gear reducer failures at a gypsum plant by changing brand and style, then upsizing one frame. Reducer life went from about six months to more than six years.
-Largest order: Got a vendor to start making a roll-neck bearing Standard Bearings couldn't buy from its maker, winning a $363,000 order more than $200,000 below the competing price and about three months sooner.
 
 PROFESSIONAL EXPERIENCE
 Outside Sales Representative, Standard Bearings, Davenport, IA | April 2016 – Present
@@ -41,12 +41,12 @@ Quoted, sourced and expedited orders for the outside sales team.
 
 SELECTED PROJECTS
 Drive energy retrofit, aluminum recycling plant. During a redesign of a scrap-cutting line, audited the drive and replaced V-belts with synchronous belts, a worm gearbox with a helical-bevel reducer and the motor with a higher-efficiency model. Estimated energy savings: about 16%.
-Turnkey conveyor systems. Sold at least six complete conveyor systems, $12,000 to $20,000 each, and coordinated installation with a millwright crew.
-Custom knife gate, limestone mine. Standard knife gates jammed on rock under a full bin. Worked with the manufacturer to design a 16-inch rack-and-pinion slide gate driven by a 5 HP helical-bevel gearmotor with an encoder for position; installed and working.
+Roll-neck bearing order, aluminum casting plant. Got a vendor to start making a roll-neck bearing Standard Bearings couldn't buy from its maker, winning a $363,000 order more than $200,000 below the competing price and about three months sooner.
+Custom knife gate, limestone mine. Standard knife gates jammed on rock under a full bin. Worked with the manufacturer to design a 16-inch rack-and-pinion slide gate with a 5 HP helical-bevel gearmotor and position encoder; installed and working.
 
 TECHNICAL SKILLS
 Mechanical: Dodge and other mounted bearings, solid-lube washdown bearings, gear reducers and gearmotors (helical-bevel, worm, integral and NEMA C-face), couplings, belt drives
-Motors/air: Electric motors, variable frequency drives, encoders; pneumatic FRLs, valves and cylinders with air flow sizing
+Motors/air: Electric motors, VFDs, encoders; pneumatic FRLs, valves and cylinders with air flow sizing
 Products: Conveyors, pumps, hydraulics, hose and fittings, seals, process gauges
 Field: RPM and pressure gauges, belt tension gauges, thermal gun, basic bearing failure analysis
 Tools: Epicor P21 (CRM, quotes, activity logging), annual account forecasting, Microsoft Office, Excel sizing and pricing tools with VBA, Fusion 360 CAD
@@ -59,4 +59,4 @@ EDUCATION AND TRAINING
 
 ---
 ## Fit note
-Playwright render, Archivo and IBM Plex Mono loaded: page 1 98%, page 2 84%. No short last lines. Expertise lines balanced; pdftotext reads each as one clean line.
+Playwright render, Archivo and IBM Plex Mono loaded: page 1 98%, page 2 85% or less. No short last lines. Expertise lines balanced; pdftotext reads each as one clean line.

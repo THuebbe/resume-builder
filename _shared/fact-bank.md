@@ -95,6 +95,13 @@ Customers are described by type, never named. Add or change facts via `skills/up
   through that period. [verified] Competitors "flat or down" is hearsay; don't claim it.
 - F-SALES-14 Urgent support: 2–3 after-hours calls a month, 2–3 same-day couriers a month, next-day
   air a couple of times a week, a hand delivery at least monthly. [approx]
+- F-SALES-16 Multi-plant expansion: broke into a plant, became one of its main suppliers, and turned
+  that into two more of the same company's plants; for its out-of-territory plant, got another
+  Standard Bearings rep an introduction. [verified — Tobi, 12-04-2026]
+- F-SALES-17 Strong wins at his plants have helped other Standard Bearings locations into the same
+  national companies' local plants (several national accounts). Standard Bearings doesn't sign
+  national contracts; it wins plant by plant on product and service. [verified — Tobi, 12-04-2026]
+  Write "helped other branches into several national accounts"; never "landed national contracts."
 - F-SALES-09 Largest account: a motor repair shop. Consignment stock of bearings, seals and paint,
   plus many new gearbox units. Likely over $300,000 in 2026. [approx — write "about $300,000"]
   Took the consignment over from a competitor whose stock sat on shelves, poorly organized. Tobi's
@@ -192,6 +199,8 @@ Customers are described by type, never named. Add or change facts via `skills/up
   size: life went to about 2 years. Customer asked for more; upsized one frame; some of those lasted
   more than 6 years and others are still running. [verified — Tobi, 11-25-2026]
   Write "from failures every six months to more than six years."
+  Brands: switched from Browning to Radicon (before Standard Bearings was a Dodge distributor). [verified — Tobi, 12-04-2026]
+  Brand names stay off resumes unless the posting is for one of them.
   The account has since moved to a competitor's contract (not a service problem).
 
 - **F-STORY-04 Belt standardization** (closures/cap manufacturer). Recurring belt wear and
@@ -259,6 +268,8 @@ Customers are described by type, never named. Add or change facts via `skills/up
   installation with a millwright crew. At least 6. Most recent about $20,000; typical $12,000–16,000.
   [verified count floor; approx range] Write "at least six" and "$12,000–20,000."
 
+- F-STORY-20 Has specified a long list of products over the years, including some at the OEM level.
+  [verified — Tobi, 12-04-2026; specific OEM examples not yet given]
 - **F-STORY-19 Dodge specifications.** Specified Dodge gearboxes at a couple of customer plants;
   interchanged other brands to Dodge; currently converting a section of a food plant to Dodge's
   solid-lube washdown bearings (in progress — write "converting," not "converted"). [verified — Tobi, 12-04-2026]

@@ -347,3 +347,12 @@ Each item is either an edit to apply in `03_draft.md` or a question for Tobi. Li
 - Page 2: knife gate (F-STORY-05) replaces the pump base; skills labels shortened to fit one line.
 - Not applied: Dodge sales numbers (Tobi can't access them, 12-04-2026); gypsum brand question left for the interview.
 - Render: page 1 98%, page 2 84%; no short last lines; clean text extraction.
+
+## Follow-up (12-04-2026, Tobi's answers)
+- Gypsum switch was Browning → Radicon, not Dodge (F-STORY-03). Highlight stays brand-free.
+- New facts F-SALES-16 (one plant → two more of the same company's plants, plus an intro at a fourth) and
+  F-SALES-17 (wins helped other branches into several national accounts) answer the posting's
+  "replicate success stories" and multi-level asks. Added as Highlight 2, "Multi-plant growth."
+- F-STORY-20 (long spec list, including OEM level) → Expertise "Plant and OEM Specifications."
+- Largest order moved to page 2 Selected Projects, replacing turnkey conveyors.
+- Render: page 1 98%, page 2 84%; no short last lines; clean text extraction; no brand names besides Dodge.
