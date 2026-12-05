@@ -130,6 +130,11 @@ Customers are described by type, never named. Add or change facts via `skills/up
   application requirements; company specialists handle heavy engineering or check his work. Brands sold:
   Numatics, Festo, Clippard, Fabco, Hyvair, StarCyl, Pneumatic C&C, Polyconn, Vacuforce, SMC, CKD,
   Norgren and others. [verified — Tobi, 11-29-2026] Write "specify" and "size"; never "pneumatics engineer."
+- F-TECH-12 Dodge: sold Dodge third-party before Standard Bearings was authorized (several gear units a
+  year). Authorized direct for about two years; since then has moved a growing share of gearbox, bearing
+  and coupling business to Dodge, and keeps accelerating it. Dodge's rep told him at their last meeting
+  that the branch is up significantly and he's very happy with its performance. No dollar figures yet.
+  [verified — Tobi, 12-04-2026] Write "moved a growing share … to Dodge"; never quote the rep or a percent.
 - F-TECH-10 Motion controllers / servos. [confirm — asked 11-25-2026, not answered]
 - F-TECH-05 Chillers: "maybe indirectly." [confirm — do not claim until he names what he supplied]
 - F-TECH-06 Electrical connectors, wire and cable, relays. [confirm — no evidence; treated as a gap]
@@ -156,6 +161,8 @@ Customers are described by type, never named. Add or change facts via `skills/up
   information). [verified — Tobi, 11-24 and 11-25-2026]
 - F-EDU-04 Data-center-specific product training. No manufacturer named when asked 11-25-2026. [confirm — do not use]
 - F-EDU-07 WEG drives course (VFDs). [verified — Tobi, 11-25-2026]
+- F-EDU-08 Dodge product training: several lunch-and-learns, seminars and online sessions on Dodge
+  product lines (after authorization; his original PT training predates it). [verified — Tobi, 12-04-2026]
 - F-EDU-06 Many plant safety orientations at customer sites; no other safety certifications. [verified]
 - F-EDU-05 Older draft listed LOTO, VFD/soft-starter training, and SKF, Dodge, Rexnord, Nord,
   Radicon training. [confirm — origin unknown, do not use yet]
@@ -252,6 +259,9 @@ Customers are described by type, never named. Add or change facts via `skills/up
   installation with a millwright crew. At least 6. Most recent about $20,000; typical $12,000–16,000.
   [verified count floor; approx range] Write "at least six" and "$12,000–20,000."
 
+- **F-STORY-19 Dodge specifications.** Specified Dodge gearboxes at a couple of customer plants;
+  interchanged other brands to Dodge; currently converting a section of a food plant to Dodge's
+  solid-lube washdown bearings (in progress — write "converting," not "converted"). [verified — Tobi, 12-04-2026]
 - **F-STORY-18 Lubricant consolidation** (food plant). Working to consolidate and source their
   lubricants. [confirm — status and result]
 
@@ -315,3 +325,4 @@ Customers are described by type, never named. Add or change facts via `skills/up
 - Weimer as employer. Any customer's name.
 - "Above company average" margin. Competitors' results. Account counts other than F-SALES-02/15.
 - Motion controllers or servos — unless he names what he's done (F-TECH-10).
+- Trade or industry association memberships or leadership roles — he has none (12-04-2026).
