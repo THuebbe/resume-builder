@@ -356,3 +356,6 @@ Each item is either an edit to apply in `03_draft.md` or a question for Tobi. Li
 - F-STORY-20 (long spec list, including OEM level) → Expertise "Plant and OEM Specifications."
 - Largest order moved to page 2 Selected Projects, replacing turnkey conveyors.
 - Render: page 1 98%, page 2 84%; no short last lines; clean text extraction; no brand names besides Dodge.
+- 12-04-2026 (later): OEM facts F-STORY-22/23/24 added as bullets 2–3 (company-wide interlock standard;
+  metric chain at a concrete-pipe-plant OEM; BOM partner for a custom fabricator). Dropped "opened nine
+  accounts" and the bucket elevator bullet for space (both remain interview stories). Page 1 98%.

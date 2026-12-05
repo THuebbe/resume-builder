@@ -270,6 +270,19 @@ Customers are described by type, never named. Add or change facts via `skills/up
 
 - F-STORY-20 Has specified a long list of products over the years, including some at the OEM level.
   [verified — Tobi, 12-04-2026; specific OEM examples not yet given]
+- **F-STORY-21 Ag OEM bearing upgrade.** An agricultural OEM bought a standard 6203 from Standard
+  Bearings; they wanted better performance, so Tobi specified a bearing with a different seal and grease
+  fill for the application. "Averaged about 100,000 per year" until the manufacturer took them direct.
+  [verified — Tobi, 12-04-2026] Units or dollars? [confirm] Possibly the same account as F-SALES-12. [confirm]
+- **F-STORY-22 Concrete pipe plant OEM.** Specified a couple of different metric chains with an OEM that
+  builds concrete pipe plants; they order several hundred feet a year. [verified — Tobi, 12-04-2026]
+- **F-STORY-23 Company-wide interlock standard.** At a manufacturer that builds its own machinery,
+  helped specify Schmersal safety interlocks (and other parts) as standard on equipment across the
+  company. [verified — Tobi, 12-04-2026] Write "made standard across the company's equipment."
+- **F-STORY-24 Custom fabricator, spec and BOM partner.** A fab shop that builds custom equipment and
+  conveyors relies on Tobi for product knowledge: he specified nearly everything they use; on a new job
+  they show him the rough idea and he builds the bill of materials, sometimes helping with the design.
+  One of his best customers; over $250,000 in equipment-heavy years. [verified — Tobi, 12-04-2026]
 - **F-STORY-19 Dodge specifications.** Specified Dodge gearboxes at a couple of customer plants;
   interchanged other brands to Dodge; currently converting a section of a food plant to Dodge's
   solid-lube washdown bearings (in progress — write "converting," not "converted"). [verified — Tobi, 12-04-2026]

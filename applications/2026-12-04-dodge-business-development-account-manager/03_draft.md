@@ -1,4 +1,4 @@
-# 03 Draft — Dodge Industrial, Business Development Account Manager (revised 12-04-2026)
+# 03 Draft — Dodge Industrial, Business Development Account Manager (revised 12-04-2026, OEM specs)
 
 === PAGE 1 ===
 
@@ -22,10 +22,10 @@ Reducer reliability: Stopped repeat gear reducer failures at a gypsum plant by c
 PROFESSIONAL EXPERIENCE
 Outside Sales Representative, Standard Bearings, Davenport, IA | April 2016 – Present
 Run a southeast Iowa territory for an industrial power transmission distributor, selling to OEM and MRO customers from first prospecting call through post-sale support.
-- Moved a growing share of gearbox, bearing and coupling sales to Dodge by specifying Dodge reducers at customer plants and interchanging competitors' products; now converting a section of a food plant to Dodge solid-lube washdown bearings.
+- Moved a growing share of gearbox, bearing and coupling sales to Dodge through plant specifications and competitive interchanges; now converting a section of a food plant to Dodge solid-lube washdown bearings.
+- Helped a manufacturer that builds its own machinery make specified safety interlocks standard across the company's equipment; specified metric chain for an OEM that builds concrete pipe plants.
+- Build the bill of materials for a custom equipment and conveyor fabricator from their rough concepts, sometimes helping with the design; over $250,000 a year in equipment-heavy years.
 - Picked a better belt material for a closures plant's recurring belt failures; it held up, and the plant switched nearly all its belts to that style.
-- Opened nine accounts in 2026 through prospecting and cold calling; all are buying, about $72,000 so far.
-- Traced a bucket elevator vibration everyone blamed on the gearbox to a worn head sprocket. A sprocket under $4,000 replaced a quoted $23,000+ gearbox and bearing job and avoided a crane.
 - Took over a competitor's consignment program at a motor repair shop and rebuilt it with labeled bins, minimums and reorder forms; with new gearbox sales, it is now the largest account at about $300,000 in 2026.
 - Set up about six manufacturer-led customer trainings on bearing installation and failure analysis, and have trained three reps in territory planning and cold calling.
 
