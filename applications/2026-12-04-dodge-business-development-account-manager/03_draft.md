@@ -1,4 +1,4 @@
-# 03 Draft — Dodge Industrial, Business Development Account Manager (revised 12-04-2026, OEM specs)
+# 03 Draft — Dodge Industrial, Business Development Account Manager (revised 12-04-2026, OEM numbers)
 
 === PAGE 1 ===
 
@@ -23,10 +23,10 @@ PROFESSIONAL EXPERIENCE
 Outside Sales Representative, Standard Bearings, Davenport, IA | April 2016 – Present
 Run a southeast Iowa territory for an industrial power transmission distributor, selling to OEM and MRO customers from first prospecting call through post-sale support.
 - Moved a growing share of gearbox, bearing and coupling sales to Dodge through plant specifications and competitive interchanges; now converting a section of a food plant to Dodge solid-lube washdown bearings.
-- Helped a manufacturer that builds its own machinery make specified safety interlocks standard across the company's equipment; specified metric chain for an OEM that builds concrete pipe plants.
+- Specified an upgraded bearing, with a different seal and grease fill, for an agricultural OEM: about 100,000 bearings and $220,000 a year.
+- Helped a spark plug maker that builds its own production machines make specified safety interlocks standard across its equipment; also specified metric chain for an OEM that builds concrete pipe plants.
 - Build the bill of materials for a custom equipment and conveyor fabricator from their rough concepts, sometimes helping with the design; over $250,000 a year in equipment-heavy years.
 - Picked a better belt material for a closures plant's recurring belt failures; it held up, and the plant switched nearly all its belts to that style.
-- Took over a competitor's consignment program at a motor repair shop and rebuilt it with labeled bins, minimums and reorder forms; with new gearbox sales, it is now the largest account at about $300,000 in 2026.
 - Set up about six manufacturer-led customer trainings on bearing installation and failure analysis, and have trained three reps in territory planning and cold calling.
 
 === PAGE 2 ===

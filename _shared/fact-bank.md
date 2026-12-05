@@ -272,13 +272,15 @@ Customers are described by type, never named. Add or change facts via `skills/up
   [verified — Tobi, 12-04-2026; specific OEM examples not yet given]
 - **F-STORY-21 Ag OEM bearing upgrade.** An agricultural OEM bought a standard 6203 from Standard
   Bearings; they wanted better performance, so Tobi specified a bearing with a different seal and grease
-  fill for the application. "Averaged about 100,000 per year" until the manufacturer took them direct.
-  [verified — Tobi, 12-04-2026] Units or dollars? [confirm] Possibly the same account as F-SALES-12. [confirm]
+  fill for the application. About 100,000 bearings a year at just over $2 each, about $220,000 a year
+  invoiced, until the manufacturer took them direct. Same account as the F-SALES-12 loss. [verified — Tobi, 12-04-2026]
+  Write "about 100,000 bearings and $220,000 a year." The loss is interview context.
 - **F-STORY-22 Concrete pipe plant OEM.** Specified a couple of different metric chains with an OEM that
   builds concrete pipe plants; they order several hundred feet a year. [verified — Tobi, 12-04-2026]
-- **F-STORY-23 Company-wide interlock standard.** At a manufacturer that builds its own machinery,
-  helped specify Schmersal safety interlocks (and other parts) as standard on equipment across the
-  company. [verified — Tobi, 12-04-2026] Write "made standard across the company's equipment."
+- **F-STORY-23 Company-wide interlock standard.** At a spark plug manufacturer that builds its own
+  production machines, helped specify Schmersal safety interlocks (and other parts) as standard on
+  equipment across the company. Sells to both the plant and its machine-build department, and helps
+  spec parts into machine builds. [verified — Tobi, 12-04-2026] Write "made standard across the company's equipment."
 - **F-STORY-24 Custom fabricator, spec and BOM partner.** A fab shop that builds custom equipment and
   conveyors relies on Tobi for product knowledge: he specified nearly everything they use; on a new job
   they show him the rough idea and he builds the bill of materials, sometimes helping with the design.

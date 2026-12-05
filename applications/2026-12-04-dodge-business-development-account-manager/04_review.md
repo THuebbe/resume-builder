@@ -359,3 +359,4 @@ Each item is either an edit to apply in `03_draft.md` or a question for Tobi. Li
 - 12-04-2026 (later): OEM facts F-STORY-22/23/24 added as bullets 2–3 (company-wide interlock standard;
   metric chain at a concrete-pipe-plant OEM; BOM partner for a custom fabricator). Dropped "opened nine
   accounts" and the bucket elevator bullet for space (both remain interview stories). Page 1 98%.
+- 12-04-2026 (latest): ag OEM bullet added (F-STORY-21 numbers); interlock bullet names a spark plug maker (F-STORY-23); consignment bullet dropped for space.
