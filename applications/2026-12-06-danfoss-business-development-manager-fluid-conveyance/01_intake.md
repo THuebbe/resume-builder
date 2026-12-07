@@ -1,6 +1,6 @@
 # 01 Intake — Danfoss, Business Development Manager - Remote (Fluid Conveyance)
 
-Run started 12-06-2026. Brand pre-screened (Tobi sent the role up for review).
+Run started 12-06-2026. Brand pre-screened. Tobi said go 12-06-2026 ("let's go ahead and make a resume").
 
 ## Go/No-go
 
