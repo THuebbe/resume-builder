@@ -327,13 +327,24 @@ Customers are described by type, never named. Add or change facts via `skills/up
 ## Mentoring and leadership
 - F-LEAD-01 Has trained three reps; all lacked territory mapping, canvassing, cold-call and
   itinerary skills; all became noticeably more effective after learning them. [verified]
-- F-LEAD-02 Mentors newer outside reps, including Sam. [verified] (Ivan too? [confirm])
+- F-LEAD-02 Mentors newer outside reps (Sam and Ivan) on territory mapping, scheduling and sales
+  technique. [verified — Ivan confirmed by Tobi, 12-07-2026]
 - F-LEAD-03 Writing "The Model Salesman" sales training course for technical people moving into
   sales (39-chapter outline). Parked 11-24-2026. [verified]
 - F-LEAD-04 "Field Notes" coaching newsletter for newer reps: managers approved starting after the
   New Year (2027) after he showed them a finished issue. [verified]
 - F-LEAD-05 Coordinates across branches, manufacturers (application engineers), millwrights and
   customer engineers. [verified — from stories]
+- F-LEAD-06 Informal sales lead at the Davenport branch for about 8 years, with no direct reports.
+  Another person holds the Branch Manager title and runs branch operations. The three inside sales
+  reps follow his direction on quoting, pricing, handling projects and some office technical issues.
+  The warehouse lead follows his direction on delivery routes and freight billing. Ivan (Elk Grove, IL
+  area) takes his guidance on customers in that area. Until 2026, branch outside sales were largely
+  his territory. [verified — Tobi, 12-07-2026]
+  Write "go-to person for pricing, quoting and sales strategy at the branch." Never write "team
+  lead," "managed" or "supervised," and never count these as years of people management.
+- F-LEAD-07 Vendors route leads and customer inquiries for the area to him as the area rep.
+  [verified — Tobi, 12-07-2026] This shows he owns the territory, not that he leads people.
 
 ## Side work (use with discretion)
 - F-SIDE-01 YardCard Elite: multi-tenant SaaS for yard-sign rental agencies (Next.js, Supabase,
@@ -353,6 +364,8 @@ Customers are described by type, never named. Add or change facts via `skills/up
 - F-REF-01 Danny (food processor customer, the same account as F-STORY-18) — possible reference; not yet asked. [verified]
   Full names and companies of references stay out of this repo; Tobi keeps them.
 - F-REF-02 Nick (limestone mining customer) — possible reference; not yet asked. [verified]
+- F-REF-03 Do not list current managers (Paul, Tim) as references or suggest recruiters contact
+  them. [verified — Tobi, 12-07-2026]
 
 ---
 
