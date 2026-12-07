@@ -348,10 +348,15 @@ Customers are described by type, never named. Add or change facts via `skills/up
 - F-LEAD-08 Coaches a newer rep (Sam) on discovery for multi-stakeholder meetings (maintenance,
   engineering, procurement): open by asking why the customer took the meeting, find the problem
   and its cost (e.g., downtime per hour) before presenting, follow threads with "tell me more."
-  Sam credits his scheduling, territory and day-planning approach to Tobi. Built AI role-play
-  prompts for practice discovery calls; used them with reps at a sales meeting.
-  [approx — from a 12-07-2026 conversation transcript; confirm with Tobi before using numbers or
-  "used at a sales meeting" on a resume]
+  Sam credits his scheduling, territory and day-planning approach to Tobi.
+  [verified — 12-07-2026 transcript, confirmed by Tobi]
+- F-LEAD-09 AI sales role-play: about two years ago (around 2024) the company ran AI role-play sales
+  calls at a sales meeting using its own prompts. Tobi helped coworkers who couldn't get the tool
+  working and gave advice in rep group discussions that others used. In his own view his call went
+  best in the group (self-assessment; interview story only, never a resume claim). Since then he has
+  built his own AI role-play sessions for discovery and sales practice; used only to train himself so
+  far. [verified — Tobi, 12-07-2026] Resume-safe: "helped peers adopt AI sales role-play training."
+  Not: "led," "designed the program," or "trained reps with AI" (not yet).
 
 ## Side work (use with discretion)
 - F-SIDE-01 YardCard Elite: multi-tenant SaaS for yard-sign rental agencies (Next.js, Supabase,
