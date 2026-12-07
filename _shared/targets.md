@@ -27,8 +27,9 @@ reviewed: 11-24-2026. Used by `skills/go-no-go.md`.
 - **Room to move up** weighs as heavily as starting pay (SEW declined partly for limited advancement).
 - **Remote or remote-capable** roles score higher (long-term plans favor location independence).
 - **Commute:** in-person roles within ~50 miles of West Branch, IA (ZIP 52358).
-- **Travel:** regional day travel and occasional overnights are fine. Flag anything 50%+ with
-  frequent overnights.
+- **Travel (updated 12-06-2026):** national and international travel is OK, including 50%, as long as
+  the job doesn't require living in a specific area away from home. A home-in-territory requirement
+  is fine only if the territory includes eastern Iowa. Still note the travel % on every posting.
 - **Work he's best at:** opening new accounts, solving technical problems on the plant floor,
   designing or specifying a fix, variety day to day.
 - **Work he likes less:** pure tending of mature accounts with no growth angle; repetitive

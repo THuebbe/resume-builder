@@ -33,3 +33,7 @@ Settled while building the first resumes (TE Connectivity screen, Stellar Energy
 - **Fact-bank gaps vs. false claims.** The SEW blind review flagged true inside-sales duties that had
   been left out of the fact bank. The rule stands (no fact, no claim), but when the review flags a
   line that came from an earlier approved draft, ask Tobi before cutting it.
+
+## 12-06-2026 — Travel and hose
+- Travel: national/international travel (up to 50%) is now acceptable if the role doesn't require relocating; home-in-territory roles must cover eastern Iowa. (Tobi, 12-06-2026) Updated `_shared/targets.md`.
+- Hose: added F-TECH-13 and Continental 200 Series detail. Claim level is "hands-on," not "strong/expert," because the experience is distributor-side setups and training, not OEM application engineering.

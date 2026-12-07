@@ -166,6 +166,13 @@ Customers are described by type, never named. Add or change facts via `skills/up
 - F-EDU-03 Manufacturer product training: Gates (belts and hose), Fenner (presentations on niche
   belting and components), Continental (belts), Global O-Ring and Seal (industry-specific seal
   information). [verified — Tobi, 11-24 and 11-25-2026]
+  Continental: a week-long "200 Series" course; 2–3 of the days on hydraulic and industrial hose.
+  [verified — Tobi, 12-06-2026]
+- F-TECH-13 Hydraulic hose and fittings, hands-on: set up a handful of hydraulic hose and fitting
+  inventory (crimp station) programs at customer sites; trained customer staff to use crimpers;
+  IDs fittings in the field with thread/seat gauges; has ridealong experience with the company's hose
+  specialist. Distributor-side, not OEM design-in. Say "hands-on hydraulic hose and fitting
+  experience," not "expert." [verified — Tobi, 12-06-2026]
 - F-EDU-04 Data-center-specific product training. No manufacturer named when asked 11-25-2026. [confirm — do not use]
 - F-EDU-07 WEG drives course (VFDs). [verified — Tobi, 11-25-2026]
 - F-EDU-08 Dodge product training: several lunch-and-learns, seminars and online sessions on Dodge
