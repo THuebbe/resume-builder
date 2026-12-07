@@ -345,6 +345,13 @@ Customers are described by type, never named. Add or change facts via `skills/up
   lead," "managed" or "supervised," and never count these as years of people management.
 - F-LEAD-07 Vendors route leads and customer inquiries for the area to him as the area rep.
   [verified — Tobi, 12-07-2026] This shows he owns the territory, not that he leads people.
+- F-LEAD-08 Coaches a newer rep (Sam) on discovery for multi-stakeholder meetings (maintenance,
+  engineering, procurement): open by asking why the customer took the meeting, find the problem
+  and its cost (e.g., downtime per hour) before presenting, follow threads with "tell me more."
+  Sam credits his scheduling, territory and day-planning approach to Tobi. Built AI role-play
+  prompts for practice discovery calls; used them with reps at a sales meeting.
+  [approx — from a 12-07-2026 conversation transcript; confirm with Tobi before using numbers or
+  "used at a sales meeting" on a resume]
 
 ## Side work (use with discretion)
 - F-SIDE-01 YardCard Elite: multi-tenant SaaS for yard-sign rental agencies (Next.js, Supabase,
