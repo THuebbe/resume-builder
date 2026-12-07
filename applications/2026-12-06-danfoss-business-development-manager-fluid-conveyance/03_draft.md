@@ -9,7 +9,7 @@ thuebbe08@gmail.com | linkedin.com/in/tobi-huebbe
 INDUSTRIAL BUSINESS DEVELOPMENT | FLUID POWER AND DISTRIBUTION CHANNEL SALES
 
 PROFESSIONAL SUMMARY
-Technical sales professional with 10 years in outside sales and 15 years with Standard Bearings, an industrial distributor of power transmission, fluid power and conveying products. Built a southeast Iowa territory to about $3 million, mostly through accounts opened by cold calling, and increased sales 35% in the last year. Knows the distribution channel from the inside and specifies hydraulic and pneumatic components for plants; OEM customers buy bearings, chain and machine components.
+Technical sales professional with 10 years in outside sales and 15 years with Standard Bearings, an industrial distributor of power transmission, fluid power and conveying products. Built an Iowa and Illinois territory to about $3 million, mostly through accounts opened by cold calling, and increased sales 35% in the last year. Knows the distribution channel from the inside and specifies hydraulic and pneumatic components for plants; OEM customers buy bearings, chain and machine components.
 
 AREAS OF EXPERTISE
 Business Development | New Account Acquisition | Fluid Power | Hydraulic Hose and Fittings | Distribution Channel Sales | OEM and MRO Accounts | Pipeline Management | Competitive Interchanges | Product Application and Selection | Customer Needs Assessment | Key Account Growth | Pneumatics | Territory and Account Development | Sales Mentoring | CRM (Epicor P21) | Plant Floor Troubleshooting
@@ -21,7 +21,7 @@ Largest order: Got a vendor to start making a roll-neck bearing Standard Bearing
 
 PROFESSIONAL EXPERIENCE
 Outside Sales Representative, Standard Bearings, Davenport, IA | April 2016 – Present
-Run a southeast Iowa territory for an industrial distributor of power transmission and fluid power products, selling to plant (MRO) and OEM customers from first prospecting call through post-sale support.
+Run an Iowa and Illinois territory for an industrial distributor of power transmission and fluid power products, selling to plant (MRO) and OEM customers from first prospecting call through post-sale support.
 - Set up in-house hydraulic hose crimping at three customer plants that had none, so they could build assemblies on site and react faster to failures; trained their staff on the crimpers.
 - Specify and size hydraulic components, including power units, pumps, cylinders and valves, and pneumatic components from air flow requirements; ID fittings in the field with thread and seat gauges.
 - As Dodge's newly authorized channel partner, moved a growing share of gearbox, bearing and coupling sales to Dodge through plant specifications and competitive interchanges.
@@ -63,4 +63,4 @@ Playwright render, Archivo and IBM Plex Mono loaded: page 1 98%, page 2 85% or l
 
 ---
 ## Fit note
-Playwright render, Archivo and IBM Plex Mono: page 1 98%, page 2 84%. No short last lines. Expertise: four balanced lines.
+Playwright render: page 1 98%, page 2 84%. No short last lines. Expertise: four balanced lines.

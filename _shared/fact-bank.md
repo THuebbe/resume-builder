@@ -109,7 +109,7 @@ Customers are described by type, never named. Add or change facts via `skills/up
 
 ## Territory and markets
 - F-MKT-01 Southeast Iowa: Quad Cities, DeWitt, Muscatine, Mount Pleasant, Burlington, Fort Madison, Keokuk. [verified]
-- F-MKT-02 Also west central Illinois and a couple of accounts in the north Chicago suburbs. [confirm — still current?]
+- F-MKT-02 Also west central Illinois and a couple of accounts in the north Chicago suburbs. Sells into both Iowa and Illinois. [verified — Tobi, 12-07-2026] Write "Iowa and Illinois territory."
 - F-MKT-03 Industries served: food processing, steel mills (more than one), mines and quarries,
   municipalities, fabricators. [verified]
 - F-MKT-04 Also: recycling/scrap, container manufacturing, gypsum, closures/caps, construction materials. [verified — from stories]
