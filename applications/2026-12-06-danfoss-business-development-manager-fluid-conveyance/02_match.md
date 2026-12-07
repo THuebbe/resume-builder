@@ -17,8 +17,20 @@
 
 Strong 8 · Partial 6 · Weak 0 · Missing 0. Top three: territory growth from accounts he opened (F-SALES-07/15), distributor-side channel knowledge with a manufacturer share shift (F-TECH-12), OEM programs (F-STORY-21/24).
 
-## Questions (sent 12-06-2026)
+## Questions (sent 12-06-2026; answered 12-07-2026 → F-TECH-13 detail, F-TECH-14)
 1. Hose brands and volume: which hydraulic hose/fitting lines does your branch sell (Gates, Continental, Parker, Eaton/Weatherhead/Aeroquip — Danfoss now owns those last three)? Rough hose sales on your accounts per year: A) under $25K B) $25–100K C) over $100K D) don't know. — raises hose from Partial
 2. Crimp programs: how many sites (exact or "at least N")? What did they replace (buying made-up assemblies, waiting on a hose shop, downtime)? Any result you can stand behind? — turns F-TECH-13 into a bullet
 3. Hydraulic OEMs: do any OEM or machine-builder customers buy hydraulic hose, fittings or hydraulic components from you (the fab shop, the spark plug machine-build group, anyone else)? A) yes, regularly B) occasionally C) no — closes the "OEM + fluid power" overlap the posting is built on
 4. Hydraulic systems beyond hose: have you specified or sold power units, pumps, cylinders or valves for a hydraulic system? A) specified/sized B) sold as replacements C) no
+
+Answers: 1) Gates, Continental, Parker, Weatherhead via Kimball; ~$25–100K/yr (approx, not on resume). 2) Three new crimp setups; goal in-house capability and faster reaction; no measured result. 3) C — no hydraulic OEM customers (added to Do-not-claim). 4) A — has specified/sized hydraulic components.
+
+Re-graded: Hydraulic hose — Partial → Strong-ish (three crimp programs, four hose lines incl. Weatherhead, Continental 200 Series). OEM + fluid power overlap — stays a gap; OEM evidence is mechanical (F-STORY-21/23/24).
+
+## Selection
+- Title bar: Industrial Business Development | Fluid Power and Distribution Channel Sales
+- Summary: distributor-insider angle; growth from opened accounts (F-SALES-07/15/01); OEM and MRO (F-SALES-04).
+- Highlights: territory growth (F-SALES-07/15), multi-plant (F-SALES-16/17), $363K roll-neck as the "complex opportunity" (F-SALES-08).
+- Bullets: crimp programs (F-TECH-13), hydraulic/pneumatic sizing (F-TECH-14/11/13), manufacturer share shift to Dodge (F-TECH-12), ag OEM (F-STORY-21), fab BOM + interlocks (F-STORY-24/23), training reps + customer trainings (F-LEAD-01, F-BUILD-07).
+- Projects: gypsum reducers (F-STORY-03), knife gate (F-STORY-05), energy retrofit (F-STORY-12, "estimated").
+- Skills: Hydraulics row first, naming Weatherhead (a Danfoss brand). Education: Continental 200 Series second.

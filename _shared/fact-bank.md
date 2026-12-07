@@ -173,6 +173,14 @@ Customers are described by type, never named. Add or change facts via `skills/up
   IDs fittings in the field with thread/seat gauges; has ridealong experience with the company's hose
   specialist. Distributor-side, not OEM design-in. Say "hands-on hydraulic hose and fitting
   experience," not "expert." [verified — Tobi, 12-06-2026]
+  Crimp programs: 3 sites ("I believe 3" — write "three"), all new setups where none existed; customers
+  wanted to bring hose assembly in-house and react faster. No measured result. [verified — Tobi, 12-07-2026]
+  Hose lines sold: Gates, Continental, Parker, and Weatherhead (through Kimball Midwest). Hose and
+  fittings on his accounts about $25,000–100,000 a year. [approx — don't put a number on the resume]
+  No OEM or machine-builder customers buy hydraulic hose or components from him. [verified — 12-07-2026]
+- F-TECH-14 Hydraulic systems: has specified or sized power units, pumps, cylinders or valves for
+  hydraulic systems (not only replacements). [verified — Tobi, 12-07-2026] Write "specify and size
+  hydraulic components"; no specific system story yet.
 - F-EDU-04 Data-center-specific product training. No manufacturer named when asked 11-25-2026. [confirm — do not use]
 - F-EDU-07 WEG drives course (VFDs). [verified — Tobi, 11-25-2026]
 - F-EDU-08 Dodge product training: several lunch-and-learns, seminars and online sessions on Dodge
@@ -351,6 +359,7 @@ Customers are described by type, never named. Add or change facts via `skills/up
 ## Do not claim
 - A bachelor's degree. Salesforce. Data center sales experience or data center training.
   Electrical connector/wire sales. Savings from the integral gearmotor recommendation (F-STORY-02).
+- Hydraulic OEM sales (no OEM buys hydraulic hose/components from him, 12-07-2026).
 - OEM design-in wins (parts written onto a customer's drawing) — unless confirmed.
 - Chillers — unless he names what he supplied.
 - 212 or 180 "active" accounts (use about 75 active). Any number not in this file.
