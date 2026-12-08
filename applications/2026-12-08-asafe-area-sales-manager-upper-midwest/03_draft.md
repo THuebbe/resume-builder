@@ -21,7 +21,7 @@ Largest order: Got a vendor to start making a roll-neck bearing Standard Bearing
 
 PROFESSIONAL EXPERIENCE
 Outside Sales Representative, Standard Bearings, Davenport, IA | April 2016 – Present
-Run an Iowa and Illinois B2B territory for an industrial distributor, managing customer relationships at food, manufacturing, mining and process plants.
+Run an Iowa and Illinois B2B territory for an industrial distributor, working with maintenance, engineering, safety and facilities staff at food, manufacturing, automotive-supplier, mining and process plants.
 - Made specified safety interlocks standard across a spark plug maker's in-house machines.
 - Sold at least six turnkey conveyor systems at $12,000–20,000 each, scoping the job and coordinating installation with a millwright crew.
 - Surveyed an aging bottling line at a condiment plant, checked the prints against what was installed, and built a quote just under $500,000, split into four phases across departments.

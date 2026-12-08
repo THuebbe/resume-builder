@@ -118,6 +118,13 @@ Customers are described by type, never named. Add or change facts via `skills/up
 - F-MKT-03 Industries served: food processing, steel mills (more than one), mines and quarries,
   municipalities, fabricators. [verified]
 - F-MKT-04 Also: recycling/scrap, container manufacturing, gypsum, closures/caps, construction materials. [verified — from stories]
+- F-MKT-05 Also (Tobi, 12-08-2026): a national retailer's distribution center buys occasionally; several
+  food plants with cold storage areas; big plants with large warehouses; an automotive sealing-parts
+  supplier (Keokuk) and the spark plug maker, which he calls "automotive adjacent." [verified]
+  Write "an automotive parts supplier"; don't claim DC or cold-storage accounts as a market he sells
+  heavily into ("occasional").
+- F-SALES-19 Works with safety coordinators and facility managers as well as maintenance.
+  [verified — Tobi, 12-08-2026]
 
 ## Products and technical knowledge
 - F-TECH-01 Bearings, power transmission, gearmotors and drives, couplings, shafts, belt drives,

@@ -183,3 +183,5 @@ Stage 04 Check status: AI-tell passes. The truth check is blocked by fixes 1, 3 
 4. Dodge bullet replaced with FDA washdown hose (F-STORY-15).
 5. Not done: page 1 at 95% full; sprocket result stays in Selected Projects on page 2.
 Render: page 1 95%, page 2 84%, no short last lines.
+
+- 12-08-2026 (after review): job overview adds safety and facilities staff (F-SALES-19) and automotive-supplier plants (F-MKT-05). Page 1 97%, no short lines.
