@@ -9,10 +9,10 @@ thuebbe08@gmail.com | linkedin.com/in/tobi-huebbe
 INDUSTRIAL OUTSIDE SALES | PLANT PROJECTS AND NEW BUSINESS DEVELOPMENT
 
 PROFESSIONAL SUMMARY
-Outside sales professional with 10 years selling to industrial plants and 15 years with Standard Bearings, an industrial distributor. Built an Iowa and Illinois territory to about $3 million, mostly through accounts opened by cold calling, and increased sales 35% in the last year. Walks plant floors with maintenance, engineering and purchasing, scopes the fix, quotes it, and manages projects through installation with outside crews.
+Outside sales professional with 10 years selling to industrial plants and 15 years with Standard Bearings, an industrial distributor. Built an Iowa and Illinois territory to about $3 million, mostly through accounts opened by cold calling, and increased sales 35% in the last year. On plant floors every week with maintenance, engineering and purchasing to find what's failing and quote the fix, from parts to turnkey conveyor systems.
 
 AREAS OF EXPERTISE
-Outside Sales | New Business Development | Territory Management | Project Management | Installation Coordination | Plant Surveys and Scoping | Quotes and Proposals | Cold Calling | Food and Beverage Plants | Manufacturing and Process Plants | Plant Floor Troubleshooting | Value-Based Selling | Customer Needs Assessment | Key Account Growth | CRM and Activity Logging
+Outside Sales | New Business Development | Territory Management | Account Management | Installation Coordination | Plant Surveys and Scoping | Quotes and Proposals | Cold Calling | Food Processing Plants | Manufacturing and Process Plants | Key Account Growth | B2B Sales | Customer Needs Assessment | Plant Floor Troubleshooting | CRM and Activity Logging
 
 CAREER HIGHLIGHTS
 Territory growth: Grew territory sales from under $500,000 in 2016 to about $3 million. Opened more than 50 of today's active accounts; they produce about 75% of sales and grew 53% in the last 12 months.
@@ -21,13 +21,13 @@ Largest order: Got a vendor to start making a roll-neck bearing Standard Bearing
 
 PROFESSIONAL EXPERIENCE
 Outside Sales Representative, Standard Bearings, Davenport, IA | April 2016 – Present
-Run an Iowa and Illinois territory for an industrial distributor, selling to food, manufacturing, mining and process plants from first prospecting call through installation and post-sale support.
+Run an Iowa and Illinois B2B territory for an industrial distributor, managing customer relationships at food, manufacturing, mining and process plants.
 - Sold at least six turnkey conveyor systems at $12,000–20,000 each, scoping the job and coordinating installation with a millwright crew.
 - Surveyed an aging bottling line at a condiment plant, checked the prints against what was installed, and built a quote just under $500,000, split into four phases across departments.
 - Set up in-house hydraulic hose crimping at three customer plants that had none, so they could build assemblies on site and react faster to failures; trained their staff on the crimpers.
 - Day-to-day contact for maintenance, planning, parts-room and purchasing staff; take two to three after-hours emergency calls a month.
 - Made specified safety interlocks standard across a spark plug maker's in-house machines, and specified an upgraded bearing for an agricultural OEM: about 100,000 bearings and $220,000 a year.
-- Trained three reps in territory planning and cold calling; other reps use the itinerary and quote forms I built.
+- Trained three reps in territory planning and cold calling; built the itinerary and quote forms other reps use.
 
 === PAGE 2 ===
 
@@ -45,11 +45,11 @@ Reducer reliability, gypsum plant. Gear reducers were failing every six months, 
 Custom knife gate, limestone mine. Standard knife gates jammed on rock under a full bin. Worked with the manufacturer to design a 16-inch rack-and-pinion slide gate with a 5 HP helical-bevel gearmotor and position encoder; installed and working.
 
 TECHNICAL SKILLS
-Sales: Territory planning, cold calling, plant surveys, quoting, project and installation coordination
+Sales: Territory planning, cold calling, plant surveys, quoting, installation coordination with a millwright crew
 Mechanical: Mounted bearings, gear reducers and gearmotors, couplings, belt drives, conveyors, seals, motors and VFDs
 Fluid power: Hydraulic hose and fittings, crimp stations; hydraulic and pneumatic components
 Field: RPM and pressure gauges, belt tension gauges, thermal gun, basic bearing failure analysis
-Tools: Epicor P21 (CRM, quotes, activity logging), annual forecasting and sales analytics dashboard, Microsoft Office, Excel sizing and pricing tools with VBA, Fusion 360 CAD
+Tools: Epicor P21 (CRM, quotes, activity logging), annual forecasting and sales analytics dashboard, Microsoft 365, Excel sizing and pricing tools with VBA, Fusion 360 CAD
 
 EDUCATION AND TRAINING
 - A.S., Engineering, Eastern Iowa Community Colleges
