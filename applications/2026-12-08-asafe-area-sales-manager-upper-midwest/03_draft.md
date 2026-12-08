@@ -9,10 +9,10 @@ thuebbe08@gmail.com | linkedin.com/in/tobi-huebbe
 INDUSTRIAL OUTSIDE SALES | CONSULTATIVE PLANT SOLUTIONS
 
 PROFESSIONAL SUMMARY
-Outside sales professional with 10 years selling to industrial plants and 15 years with Standard Bearings, an industrial distributor. Built an Iowa and Illinois territory to about $3 million, mostly through accounts opened by cold calling, and increased sales 35% in the last year. Talks uptime and ROI with plant engineers, planners and maintenance, then scopes and quotes the fix, from parts to turnkey conveyor systems.
+Outside sales professional with 10 years selling to industrial plants and 15 years with Standard Bearings, an industrial distributor. Built an Iowa and Illinois territory to about $3 million, mostly through accounts opened by cold calling, and increased sales 35% in the last year. Talks uptime and ROI with plant engineers and planners, then scopes and quotes the fix, from parts to turnkey conveyor systems.
 
 AREAS OF EXPERTISE
-Outside Sales | New Business Development | Territory Management | Account Management | Consultative Selling | Plant Surveys and Scoping | Quotes and Proposals | Cold Calling | Distribution Channel Sales | Installation Coordination | Key Account Growth | B2B Sales | Customer Needs Assessment | Plant Floor Troubleshooting | CRM and Activity Logging
+Outside Sales | New Business Development | Territory Management | Account Management | Consultative Selling | Plant Surveys and Scoping | Quotes and Proposals | Cold Calling | Industrial Distribution Sales | Installation Coordination | Key Account Growth | B2B Sales | Customer Needs Assessment | Plant Floor Troubleshooting | CRM and Activity Logging
 
 CAREER HIGHLIGHTS
 Territory growth: Grew territory sales from under $500,000 in 2016 to about $3 million. Opened more than 50 of today's active accounts; they produce about 75% of sales and grew 53% in the last 12 months.
@@ -22,10 +22,11 @@ Largest order: Got a vendor to start making a roll-neck bearing Standard Bearing
 PROFESSIONAL EXPERIENCE
 Outside Sales Representative, Standard Bearings, Davenport, IA | April 2016 – Present
 Run an Iowa and Illinois B2B territory for an industrial distributor, managing customer relationships at food, manufacturing, mining and process plants.
-- Made specified safety interlocks standard across a spark plug maker's in-house machines, and specified an upgraded bearing for an agricultural OEM: about 100,000 bearings and $220,000 a year.
+- Made specified safety interlocks standard across a spark plug maker's in-house machines.
 - Sold at least six turnkey conveyor systems at $12,000–20,000 each, scoping the job and coordinating installation with a millwright crew.
 - Surveyed an aging bottling line at a condiment plant, checked the prints against what was installed, and built a quote just under $500,000, split into four phases across departments.
-- As Dodge's newly authorized channel partner, moved a growing share of gearbox, bearing and coupling sales to Dodge through plant specifications and competitive interchanges.
+- Replaced a food plant's washdown hose that wasn't FDA-rated with a compliant assembly that cost less.
+- Specified an upgraded bearing, with a different seal and grease fill, for an agricultural OEM: about 100,000 bearings and $220,000 a year.
 - Set up in-house hydraulic hose crimping at three customer plants that had none, so they could build assemblies on site and react faster to failures; trained their staff on the crimpers.
 - Trained three reps in territory planning and cold calling; built the itinerary and quote forms other reps use.
 
