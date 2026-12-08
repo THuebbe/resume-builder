@@ -101,6 +101,11 @@ Customers are described by type, never named. Add or change facts via `skills/up
 - F-SALES-17 Strong wins at his plants have helped other Standard Bearings locations into the same
   national companies' local plants (several national accounts). Standard Bearings doesn't sign
   national contracts; it wins plant by plant on product and service. [verified — Tobi, 12-04-2026]
+- F-SALES-18 Selling style (Tobi, A-SAFE recruiter call 12-08-2026): started as a technical salesman;
+  lately more consultative, talking with plant engineers and planners about uptime and ROI: what the
+  problem is costing, what solving it returns. This has led to multiple projects, some completed, some
+  in progress. Fast-turnaround parts service too (customers text for stock). [verified — his own words]
+  Resume-safe: "consultative selling," "uptime and ROI conversations with plant engineers and planners."
   Write "helped other branches into several national accounts"; never "landed national contracts."
 - F-SALES-09 Largest account: a motor repair shop. Consignment stock of bearings, seals and paint,
   plus many new gearbox units. Likely over $300,000 in 2026. [approx — write "about $300,000"]
