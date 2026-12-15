@@ -1,0 +1,2 @@
+# 02 Match — Henkel
+Reused A-SAFE content (reviewed twice). Changes: summary leads with consultative, value-based selling and distributor knowledge (F-SALES-18, F-JOB-01/02); retention + expansion + new business (F-SALES-15/16); multi-level stakeholders (F-SALES-19); pipeline/forecasting dashboard (F-TOOL-09); application work with manufacturer engineering (F-STORY-05). No gap questions. Loctite not mentioned.
