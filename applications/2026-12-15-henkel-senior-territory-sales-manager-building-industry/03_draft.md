@@ -9,10 +9,10 @@ thuebbe08@gmail.com | linkedin.com/in/tobi-huebbe
 TECHNICAL INDUSTRIAL SALES | CONSULTATIVE TERRITORY AND ACCOUNT GROWTH
 
 PROFESSIONAL SUMMARY
-Outside sales professional with 10 years selling to industrial plants and 15 years with Standard Bearings, an industrial distributor; knows from the inside how distributors choose which manufacturer's line to push. Built an Iowa and Illinois territory to about $3 million through new accounts and growth in existing ones, up 35% in the last year. Sells on uptime and ROI with plant engineers and planners.
+Outside sales professional with 10 years selling to industrial plants and 15 years with Standard Bearings, an industrial distributor. Built an Iowa and Illinois territory to about $3 million through new accounts and growth in existing ones, up 35% in the last year. Sells on uptime and ROI with plant engineers and planners, and brings in manufacturers' specialists when a problem needs them.
 
 AREAS OF EXPERTISE
-Consultative Selling | Key Account Growth | New Business Development | Territory Management | Industrial Distribution Sales | Account Retention and Expansion | Cold Calling | CRM | Plant Surveys and Scoping | Quotes and Proposals | Pipeline and Forecasting | Sales Mentoring | OEM and MRO Accounts | Plant Operations Relationships | Customer Needs Assessment
+Consultative Selling | Key Account Growth | New Business Development | Territory Management | Industrial Distribution Sales | Account Expansion | Customer Relationships | CRM | Plant Surveys and Scoping | Quotes and Proposals | Sales Forecasting | Cold Calling | OEM and MRO Accounts | Customer Needs Assessment | Sales Mentoring
 
 CAREER HIGHLIGHTS
 Territory growth: Grew territory sales from under $500,000 in 2016 to about $3 million. Opened more than 50 of today's active accounts; they produce about 75% of sales and grew 53% in the last 12 months.
@@ -21,7 +21,7 @@ Largest order: Got a vendor to start making a roll-neck bearing Standard Bearing
 
 PROFESSIONAL EXPERIENCE
 Outside Sales Representative, Standard Bearings, Davenport, IA | April 2016 – Present
-Run an Iowa and Illinois B2B territory for an industrial distributor, working with plant operations, maintenance, engineering, safety and purchasing staff at manufacturing, food, automotive-supplier, mining and process plants.
+Run an Iowa and Illinois B2B territory for an industrial distributor, working with maintenance, planning, engineering, safety and purchasing staff at manufacturing, food, automotive-supplier, mining, gypsum and construction-materials plants.
 - Specified an upgraded bearing, with a different seal and grease fill, for an agricultural OEM: about 100,000 bearings and $220,000 a year.
 - Made specified safety interlocks standard across a spark plug maker's in-house machines.
 - Since Standard Bearings became an authorized Dodge distributor, moved a growing share of gearbox, bearing and coupling sales to Dodge through plant specifications and competitive interchanges.
