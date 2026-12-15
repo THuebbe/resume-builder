@@ -9,7 +9,7 @@ thuebbe08@gmail.com | linkedin.com/in/tobi-huebbe
 TECHNICAL INDUSTRIAL SALES | CONSULTATIVE TERRITORY AND ACCOUNT GROWTH
 
 PROFESSIONAL SUMMARY
-Outside sales professional with 10 years selling to industrial plants and 15 years with Standard Bearings, an industrial distributor; knows from the inside how distributors choose which manufacturer's line to push. Built an Iowa and Illinois territory to about $3 million through new accounts and growth inside existing ones, and increased sales 35% in the last year. Sells on uptime and ROI with plant engineers and planners, from parts to turnkey projects.
+Outside sales professional with 10 years selling to industrial plants and 15 years with Standard Bearings, an industrial distributor; knows from the inside how distributors choose which manufacturer's line to push. Built an Iowa and Illinois territory to about $3 million through new accounts and growth in existing ones, up 35% in the last year. Sells on uptime and ROI with plant engineers and planners.
 
 AREAS OF EXPERTISE
 Consultative Selling | Key Account Growth | New Business Development | Territory Management | Industrial Distribution Sales | Account Retention and Expansion | Cold Calling | CRM | Plant Surveys and Scoping | Quotes and Proposals | Pipeline and Forecasting | Sales Mentoring | OEM and MRO Accounts | Plant Operations Relationships | Customer Needs Assessment
