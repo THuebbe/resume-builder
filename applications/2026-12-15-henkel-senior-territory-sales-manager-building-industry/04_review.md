@@ -208,3 +208,5 @@ Stage 04 Check is not met until items 1–4 are applied to `03_draft.md` or answ
 4. "Pipeline and Forecasting" → "Sales Forecasting" (F-TOOL-09).
 5. "process plants" → "gypsum and construction-materials plants" (F-MKT-04), not called building products.
 Render: page 1 99%, page 2 84%, no short last lines.
+
+- 12-15-2026 (Tobi answers): F-SALES-20, F-TOOL-10, F-STORY-25 added. Restored "Account Retention and Expansion" and "Pipeline and Forecasting"; added production to scope line; crimp bullet replaced by reducer-retention story.

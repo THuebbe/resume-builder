@@ -127,6 +127,15 @@ Customers are described by type, never named. Add or change facts via `skills/up
   [verified — Tobi, 12-08-2026]
 
 ## Products and technical knowledge
+- F-SALES-20 Production staff: at some plants production works closely with maintenance, and he works
+  with them directly; elsewhere production joins when he works with planners and engineering.
+  [verified — Tobi, 12-15-2026] Write "production" alongside maintenance/engineering, not "plant operations" alone.
+- F-TOOL-10 Open quotes are tracked in a company portal; inside sales watches it closely, Tobi follows
+  the bigger projects. [verified — Tobi, 12-15-2026] Resume-safe: "track open quotes on larger projects";
+  "pipeline" OK in a skills tag, not as a claim of running a formal pipeline process.
+- F-STORY-25 Retention: a customer wanted to switch gear reducer brands after problems. Tobi showed the
+  cause was the configuration, not the brand; the customer stayed with the same maker in a slightly
+  different style. [verified — Tobi, 12-15-2026] Customer not named. Supports "account retention."
 - F-TECH-01 Bearings, power transmission, gearmotors and drives, couplings, shafts, belt drives,
   hydraulics, pneumatics, vacuum, hose and fittings, screw and belt conveyors, bucket elevators,
   seals, process gauges, PLC basics. [verified]
