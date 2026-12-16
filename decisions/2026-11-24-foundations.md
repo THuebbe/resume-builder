@@ -37,3 +37,6 @@ Settled while building the first resumes (TE Connectivity screen, Stellar Energy
 ## 12-06-2026 — Travel and hose
 - Travel: national/international travel (up to 50%) is now acceptable if the role doesn't require relocating; home-in-territory roles must cover eastern Iowa. (Tobi, 12-06-2026) Updated `_shared/targets.md`.
 - Hose: added F-TECH-13 and Continental 200 Series detail. Claim level is "hands-on," not "strong/expert," because the experience is distributor-side setups and training, not OEM application engineering.
+
+## 12-15-2026 — Bold claims rule
+Tobi: bold claims are fine if backable. Writers may propose claims beyond the fact bank by asking "Would it be true if I said '[claim]'?" and log yes answers. Small counts may be written as "multiple" when an exact number undersells. Recorded in `_shared/voice.md`.

@@ -136,6 +136,8 @@ Customers are described by type, never named. Add or change facts via `skills/up
 - F-STORY-25 Retention: a customer wanted to switch gear reducer brands after problems. Tobi showed the
   cause was the configuration, not the brand; the customer stayed with the same maker in a slightly
   different style. [verified — Tobi, 12-15-2026] Customer not named. Supports "account retention."
+- F-SALES-21 "Most of my growth has come from conversations like that" (fixing the real problem, not
+  selling the next product). Tobi approved as accurate, 12-15-2026. Cover letters/interviews.
 - F-TECH-01 Bearings, power transmission, gearmotors and drives, couplings, shafts, belt drives,
   hydraulics, pneumatics, vacuum, hose and fittings, screw and belt conveyors, bucket elevators,
   seals, process gauges, PLC basics. [verified]
@@ -343,7 +345,7 @@ Customers are described by type, never named. Add or change facts via `skills/up
   quote-building tools and AI prompts; others have asked for his sales dashboard app. [verified]
   Write "built quoting and itinerary tools other reps use."
 - F-BUILD-07 Facilitated about 6 customer lunch-and-learns run by manufacturers (bearing installation,
-  failure analysis, best practices). [verified] Write "set up," not "led."
+  failure analysis, best practices). [verified] Write "set up," not "led." May also write "multiple" instead of the count (Tobi, 12-15-2026).
 
 ## Mentoring and leadership
 - F-LEAD-01 Has trained three reps; all lacked territory mapping, canvassing, cold-call and

@@ -14,6 +14,13 @@ reviewed: 11-24-2026
 - **Describe customers, never name them.** "A pork processor," "a limestone mining operation."
 - **Employer = Standard Bearings.** Never Weimer, never "a Weimer company."
 
+- **Bold, backable claims are welcome** (Tobi, 12-15-2026). Don't flatten writing to the plainest true
+  sentence. A confident claim is fine when it's true and Tobi can back it in an interview
+  ("Most of my growth has come from conversations like that"). If the fact bank doesn't already
+  cover it, ask him first in this form: "Would it be true if I said '[claim]'?" Log a yes in the fact bank.
+- **Counts that undersell:** when an exact small number could read as unimpressive, a word like
+  "multiple" is OK if it's true (Tobi, 12-15-2026: "multiple manufacturer-led trainings," not "six").
+
 ## Don't (AI tells recruiters screen for)
 - Words: spearheaded, leveraged, orchestrated, honed, streamlined, synergy, robust, seamless, delve,
   dynamic, results-driven, passionate, detail-oriented, team player, go-getter, proven track record,
