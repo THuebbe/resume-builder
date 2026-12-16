@@ -9,14 +9,14 @@ thuebbe08@gmail.com | linkedin.com/in/tobi-huebbe
 TECHNICAL INDUSTRIAL SALES | CONSULTATIVE TERRITORY AND ACCOUNT GROWTH
 
 PROFESSIONAL SUMMARY
-Outside sales professional with 10 years selling to industrial plants and 15 years with Standard Bearings, an industrial distributor. Built an Iowa and Illinois territory to about $3 million through new accounts and growth in existing ones, up 35% in the last year. Sells on uptime and ROI with plant engineers and planners, and brings in manufacturers' specialists when a problem needs them.
+Outside sales professional with 10 years selling to industrial plants and 15 years with Standard Bearings, an industrial distributor. Built an Iowa and Illinois territory to over $3 million through new accounts and growth in existing ones, up 35% in the last year. Sells on uptime and ROI with plant engineers and planners, and brings in manufacturers' specialists when a problem needs them.
 
 AREAS OF EXPERTISE
 Consultative Selling | Key Account Growth | New Business Development | Territory Management | Industrial Distribution Sales | Account Retention and Expansion | Customer Relationships | CRM | Plant Surveys and Scoping | Quotes and Proposals | Pipeline and Forecasting | Cold Calling | OEM and MRO Accounts | Customer Needs Assessment | Sales Mentoring
 
 CAREER HIGHLIGHTS
-Territory growth: Grew territory sales from under $500,000 in 2016 to about $3 million. Opened more than 50 of today's active accounts; they produce about 75% of sales and grew 53% in the last 12 months.
-Multi-plant growth: Became a main supplier at one plant, then won two more of the company's plants and introduced a colleague at a fourth; wins like this have helped other branches into several national accounts.
+Territory growth: Grew territory sales from under $500,000 in 2016 to over $3 million. Opened more than 50 of today's active accounts; they produce about 75% of sales and grew 53% in the last 12 months.
+Multi-plant growth: Became a main supplier at one location, then won two more of the company's plants and introduced a colleague at a fourth; wins like this have helped other branches into several national accounts.
 Largest order: Got a vendor to start making a roll-neck bearing Standard Bearings couldn't buy from its maker, winning a $363,000 order more than $200,000 below the competing price and about three months sooner.
 
 PROFESSIONAL EXPERIENCE
