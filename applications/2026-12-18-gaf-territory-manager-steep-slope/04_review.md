@@ -323,3 +323,4 @@ Ranked fixes (blunt):
 - 10 Questions Q1–Q8 go to Tobi with the PDF.
 - 11 No edit. 12 Kept the highlight labels (shared template). 13 Render passed: page 1 at 99%, page 2 at 84%, no widows.
 - Check: passes. No truth items are open.
+- 12-18-2026 follow-up: Tobi confirmed three facts (F-TOOL-04 prints, F-LEAD-04 designed/not launched, new F-LEAD-10 role-play tool). Added the prints to TOOLS; left the role-play tool and Field Notes off (page 2 over 85%, low GAF relevance).

@@ -175,6 +175,8 @@ Customers are described by type, never named. Add or change facts via `skills/up
 - F-TOOL-02 Not Salesforce. Has used P21's CRM features and his own follow-up tracker. [verified]
 - F-TOOL-03 Excel: sizing and pricing tools; VBA automation for cross-workbook part-number lookups. [verified]
 - F-TOOL-04 Fusion 360: parts, assemblies, sheet metal with flat patterns, drawing packages. Self-taught. [verified]
+  Occasionally drafts engineering prints for customers and machine shops (did one 12-18-2026).
+  [verified — Tobi, 12-18-2026] Write "drafts engineering prints for customers and machine shops."
 - F-TOOL-05 3D printing (designed and printed replacement parts). [verified]
 - F-TOOL-06 Microsoft 365 / Outlook / Copilot. [verified]
 - F-TOOL-09 Uses the company's annual forecasting dashboard: sales and GP by account, prior year vs.
@@ -356,7 +358,9 @@ Customers are described by type, never named. Add or change facts via `skills/up
 - F-LEAD-03 Writing "The Model Salesman" sales training course for technical people moving into
   sales (39-chapter outline). Parked 11-24-2026. [verified]
 - F-LEAD-04 "Field Notes" coaching newsletter for newer reps: managers approved starting after the
-  New Year (2027) after he showed them a finished issue. [verified]
+  New Year (2027) after he showed them a finished issue. [verified] He designed it. Not launched yet
+  (12-18-2026). [verified — Tobi] Write "designed a coaching newsletter for newer reps, approved by
+  management for 2027." Never "publishes" or "writes" until it launches.
 - F-LEAD-05 Coordinates across branches, manufacturers (application engineers), millwrights and
   customer engineers. [verified — from stories]
 - F-LEAD-06 Informal sales lead at the Davenport branch for about 8 years, with no direct reports.
@@ -381,6 +385,9 @@ Customers are described by type, never named. Add or change facts via `skills/up
   built his own AI role-play sessions for discovery and sales practice; used only to train himself so
   far. [verified — Tobi, 12-07-2026] Resume-safe: "helped peers adopt AI sales role-play training."
   Not: "led," "designed the program," or "trained reps with AI" (not yet).
+- F-LEAD-10 Built an AI sales role-play practice tool in two versions, Microsoft Copilot and Claude.
+  [verified — Tobi, 12-18-2026] Not yet piloted with other reps. Write "built an AI sales role-play
+  practice tool (Copilot and Claude versions)." Never "rolled out," "adopted" or "used by the team."
 
 ## Side work (use with discretion)
 - F-SIDE-01 YardCard Elite: multi-tenant SaaS for yard-sign rental agencies (Next.js, Supabase,

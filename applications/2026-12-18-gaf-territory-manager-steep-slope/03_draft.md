@@ -50,7 +50,7 @@ Sales: Territory planning, cold calling, plant surveys, quoting, installation co
 Mechanical: Mounted bearings, gear reducers and gearmotors, couplings, belt drives, conveyors, seals, motors and VFDs
 Fluid power: Hydraulic hose and fittings, crimp stations; hydraulic and pneumatic components
 Field: RPM and pressure gauges, belt tension gauges, thermal gun, basic bearing failure analysis
-Tools: Epicor P21 (CRM, quotes, activity logging), annual forecasting and sales analytics dashboard, Microsoft 365, Excel sizing and pricing tools with VBA, Fusion 360 CAD
+Tools: Epicor P21 (CRM, quotes, activity logging), forecasting dashboard, Microsoft 365, Excel tools with VBA, Fusion 360 CAD (prints for customers and machine shops)
 
 EDUCATION AND TRAINING
 - A.S., Engineering, Eastern Iowa Community Colleges
