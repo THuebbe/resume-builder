@@ -6,18 +6,18 @@ TOBI HUEBBE
 West Branch, IA | 319-499-2608
 thuebbe08@gmail.com | linkedin.com/in/tobi-huebbe
 
-TERRITORY SALES | NEW BUSINESS DEVELOPMENT AND CONSULTATIVE SELLING
+TERRITORY SALES | NEW BUSINESS DEVELOPMENT AND VALUE SELLING
 
 PROFESSIONAL SUMMARY
-Outside sales professional with 10 years building a territory and 15 years with Standard Bearings, an industrial distributor. Grew an Iowa and Illinois territory about sixfold since 2016, mostly through accounts opened by cold calling, and increased sales 35% in the last year. Sells through uptime and ROI conversations with plant engineers and planners, and keeps customers by solving the problem behind the order.
+Outside sales professional with 10 years building a territory and 15 years with Standard Bearings, an industrial distributor. Grew an Iowa and Illinois territory about sixfold since 2016, mostly through accounts opened by cold calling, and increased sales 35% in the last year. Sells on value against lower-priced competitors and grows accounts by fixing the real problem, not just filling the order.
 
 AREAS OF EXPERTISE
-New Business Development | Territory Management | Cold Calling | Consultative Selling | Customer Relationships | Industrial Distribution Sales | Key Account Growth | Competitive Interchanges | Sales Mentoring | Pipeline and Forecasting | Quotes and Proposals | Plant Floor Troubleshooting | Customer Training | Account Retention and Expansion | CRM and Activity Logging | Closing
+New Business Development | Territory Management | Cold Calling | Value Selling | Customer Relationships | Industrial Distribution Sales | Key Account Growth | Competitive Interchanges | Sales Mentoring | Pipeline and Forecasting | Quotes and Proposals | Plant Floor Troubleshooting | Objection Handling | Account Retention and Expansion | CRM and Activity Logging | Closing
 
 CAREER HIGHLIGHTS
 Territory growth: Grew territory sales from under $500,000 in 2016 to over $3 million. Opened more than 50 of today's active accounts; they produce about 75% of sales and grew 53% in the last 12 months.
 Multi-plant growth: Became a main supplier at one location, then won two more of the company's plants and introduced a colleague at a fourth; wins like this have helped other branches into several national accounts.
-Largest order: Got a vendor to start making a roll-neck bearing Standard Bearings couldn't buy from its maker, winning a $363,000 order more than $200,000 below the competing price and about three months sooner.
+Largest order: Got a vendor to start making a roll-neck bearing Standard Bearings couldn't buy from its maker; delivered about three months sooner and won a $363,000 order over $200,000 under the competing price.
 
 PROFESSIONAL EXPERIENCE
 Outside Sales Representative, Standard Bearings, Davenport, IA | April 2016 – Present
@@ -25,7 +25,7 @@ Run an Iowa and Illinois B2B territory for an industrial distributor, selling to
 - Since Standard Bearings became an authorized Dodge distributor, moved a growing share of gearbox, bearing and coupling sales to Dodge through plant specifications and competitive interchanges.
 - Set up multiple manufacturer-led lunch-and-learns for customers on bearing installation, failure analysis and best practices.
 - Turned a same-day emergency part into a new account: the plant was running within hours, and the meeting it earned uncovered about $25,000 a year the plant spent on couriers; repeat orders since.
-- Fixed recurring belt wear at a closures manufacturer with a better belt material; the customer then switched nearly all of its belts to it.
+- Kept a customer from switching gear reducer brands by showing the configuration was the real problem, earning the trust that kept the account.
 - Brought vendor-managed fastener inventory to a limestone mine: one department first, two more asked for it, and it now runs as a test in a small division before a larger one.
 - Take two to three after-hours calls a month and arrange two to three same-day couriers a month to keep customers running.
 - Trained three reps in territory planning and cold calling; built quoting and itinerary tools other reps use.
@@ -50,7 +50,7 @@ Sales: Territory planning, cold calling, plant surveys, quoting, installation co
 Mechanical: Mounted bearings, gear reducers and gearmotors, couplings, belt drives, conveyors, seals, motors and VFDs
 Fluid power: Hydraulic hose and fittings, crimp stations; hydraulic and pneumatic components
 Field: RPM and pressure gauges, belt tension gauges, thermal gun, basic bearing failure analysis
-Tools: Epicor P21 (CRM, quotes, activity logging), forecasting dashboard, Microsoft 365, Excel tools with VBA, Fusion 360 CAD (prints for customers and machine shops)
+Tools: Epicor P21 (CRM, quotes, activity logging), Microsoft 365, Google Sheets, Excel with VBA, Fusion 360 CAD (prints for customers and machine shops)
 
 EDUCATION AND TRAINING
 - A.S., Engineering, Eastern Iowa Community Colleges

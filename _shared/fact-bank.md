@@ -131,12 +131,21 @@ Customers are described by type, never named. Add or change facts via `skills/up
 - F-SALES-20 Production staff: at some plants production works closely with maintenance, and he works
   with them directly; elsewhere production joins when he works with planners and engineering.
   [verified — Tobi, 12-15-2026] Write "production" alongside maintenance/engineering, not "plant operations" alone.
+- F-TOOL-11 Google Sheets: has used it on several projects (including a cost-savings tracker).
+  [verified — Tobi, 12-18-2026] List as a tool; don't claim a specific Sheets workflow at work.
+- F-WORK-01 Physical/field: comfortable at heights. Climbs a roughly 150-foot grated staircase at one
+  plant; has been on top of bins and silos. [verified — Tobi, 12-18-2026]
 - F-TOOL-10 Open quotes are tracked in a company portal; inside sales watches it closely, Tobi follows
   the bigger projects. [verified — Tobi, 12-15-2026] Resume-safe: "track open quotes on larger projects";
   "pipeline" OK in a skills tag, not as a claim of running a formal pipeline process.
 - F-STORY-25 Retention: a customer wanted to switch gear reducer brands after problems. Tobi showed the
   cause was the configuration, not the brand; the customer stayed with the same maker in a slightly
   different style. [verified — Tobi, 12-15-2026] Customer not named. Supports "account retention."
+  Tobi pushed back on the customer and kept them from spending thousands unnecessarily; it earned a lot
+  of trust. Counts as an objection handled. [verified — Tobi, 12-18-2026]
+- F-SALES-22 Value selling: has sold many times on value when his price was higher than the
+  competition's. [verified — Tobi, 12-18-2026] May write "value selling" and "sells on value against
+  lower-priced competitors." (The $363K roll-neck order was a price win; don't pair the two in one line.)
 - F-SALES-21 "Most of my growth has come from conversations like that" (fixing the real problem, not
   selling the next product). Tobi approved as accurate, 12-15-2026. Cover letters/interviews.
 - F-TECH-01 Bearings, power transmission, gearmotors and drives, couplings, shafts, belt drives,
@@ -358,9 +367,9 @@ Customers are described by type, never named. Add or change facts via `skills/up
 - F-LEAD-03 Writing "The Model Salesman" sales training course for technical people moving into
   sales (39-chapter outline). Parked 11-24-2026. [verified]
 - F-LEAD-04 "Field Notes" coaching newsletter for newer reps: managers approved starting after the
-  New Year (2027) after he showed them a finished issue. [verified] He designed it. Not launched yet
-  (12-18-2026). [verified — Tobi] Write "designed a coaching newsletter for newer reps, approved by
-  management for 2027." Never "publishes" or "writes" until it launches.
+  New Year (2027) after he showed them a finished issue. [verified] He designed and wrote it. Not
+  launched yet (12-18-2026). [verified — Tobi] Write "wrote a coaching newsletter for newer reps,
+  approved by management for 2027." Never "publishes" or "distributes" until it launches.
 - F-LEAD-05 Coordinates across branches, manufacturers (application engineers), millwrights and
   customer engineers. [verified — from stories]
 - F-LEAD-06 Informal sales lead at the Davenport branch for about 8 years, with no direct reports.
