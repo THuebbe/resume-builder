@@ -82,6 +82,10 @@ Customers are described by type, never named. Add or change facts via `skills/up
   $144,000 each from the other manufacturer (about 37% lower, about $210,000 less across 4), and
   about 3 months faster. [verified — Tobi, 11-25-2026; lead time approx]
   Write "a $363,000 order," "more than $200,000 below the competing price," "about three months sooner."
+  Also a value sale: the new bearing was an improved design. When it eventually fails, its failure mode
+  does less damage than the one the plant had been getting. Tobi believes this, with the price, is why
+  they switched brands. [verified — Tobi, 12-18-2026] May write "a better-designed bearing whose
+  failure does less damage."
 - F-SALES-10 Gross margin on his territory: 29.4% (11-2024 to 10-2025), 28.6% (11-2025 to 10-2026); through Q3: 29.9% (2025), 29.1% (2026). [verified — Tobi, 11-25-2026]
   Company average unknown (he guesses 22–25%); never claim "above average."
   Decision 11-25-2026: margin stays off resumes; use it in interviews only.
@@ -141,6 +145,10 @@ Customers are described by type, never named. Add or change facts via `skills/up
 - F-STORY-25 Retention: a customer wanted to switch gear reducer brands after problems. Tobi showed the
   cause was the configuration, not the brand; the customer stayed with the same maker in a slightly
   different style. [verified — Tobi, 12-15-2026] Customer not named. Supports "account retention."
+  SAME EVENT as F-STORY-02 (Tobi, 12-18-2026). The customer was about to scrap a handful of gearboxes
+  at hundreds of dollars each; Tobi kept them from switching. The NEMA C-face adapter sale hasn't
+  happened only because the gearbox hasn't failed again. May write "kept a customer from scrapping
+  multiple gearboxes, saving them thousands." Still never claim savings from the adapters.
   Tobi pushed back on the customer and kept them from spending thousands unnecessarily; it earned a lot
   of trust. Counts as an objection handled. [verified — Tobi, 12-18-2026]
 - F-SALES-22 Value selling: has sold many times on value when his price was higher than the
@@ -241,8 +249,9 @@ Customers are described by type, never named. Add or change facts via `skills/up
   time, the customer wanted to replace that whole brand of motors and gearboxes. Tobi pushed back: the
   brand was fine, the integral style was the problem. Recommended a separate gearbox with a NEMA
   C-face motor: faster lead times, parts on the shelf, replace only the failed piece.
-  [verified] Not adopted yet: stalled waiting on information from the customer. No savings to claim.
-  Interview story about technical judgment only; never claim a result.
+  [verified] Adapter sale not made yet (the gearbox hasn't failed again). Same event as F-STORY-25:
+  avoided-switch savings ARE claimable there (Tobi, 12-18-2026). No savings from the adapters.
+  Resume use goes through F-STORY-25 (avoided switch). Never claim adapter results.
 
 - **F-STORY-03 Gearbox reliability turnaround** (gypsum plant). Reducers failing every 6 months,
   sometimes in 2–3 weeks, from cracked cast housings. Switched brand and style at the same frame
@@ -423,7 +432,7 @@ Customers are described by type, never named. Add or change facts via `skills/up
 
 ## Do not claim
 - A bachelor's degree. Salesforce. Data center sales experience or data center training.
-  Electrical connector/wire sales. Savings from the integral gearmotor recommendation (F-STORY-02).
+  Electrical connector/wire sales. Savings from the NEMA adapter recommendation (F-STORY-02); avoided-switch savings are OK (F-STORY-25).
 - Hydraulic OEM sales (no OEM buys hydraulic hose/components from him, 12-07-2026).
 - OEM design-in wins (parts written onto a customer's drawing) — unless confirmed.
 - Chillers — unless he names what he supplied.

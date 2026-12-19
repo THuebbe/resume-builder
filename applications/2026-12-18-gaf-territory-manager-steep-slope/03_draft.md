@@ -17,7 +17,7 @@ New Business Development | Territory Management | Cold Calling | Value Selling |
 CAREER HIGHLIGHTS
 Territory growth: Grew territory sales from under $500,000 in 2016 to over $3 million. Opened more than 50 of today's active accounts; they produce about 75% of sales and grew 53% in the last 12 months.
 Multi-plant growth: Became a main supplier at one location, then won two more of the company's plants and introduced a colleague at a fourth; wins like this have helped other branches into several national accounts.
-Largest order: Got a vendor to start making a roll-neck bearing Standard Bearings couldn't buy from its maker; delivered about three months sooner and won a $363,000 order over $200,000 under the competing price.
+Largest order: Got a vendor to start making a better-designed roll-neck bearing whose failure does less damage; won a $363,000 order, delivered about three months sooner and over $200,000 under the competing price.
 
 PROFESSIONAL EXPERIENCE
 Outside Sales Representative, Standard Bearings, Davenport, IA | April 2016 – Present
@@ -25,7 +25,7 @@ Run an Iowa and Illinois B2B territory for an industrial distributor, selling to
 - Since Standard Bearings became an authorized Dodge distributor, moved a growing share of gearbox, bearing and coupling sales to Dodge through plant specifications and competitive interchanges.
 - Set up multiple manufacturer-led lunch-and-learns for customers on bearing installation, failure analysis and best practices.
 - Turned a same-day emergency part into a new account: the plant was running within hours, and the meeting it earned uncovered about $25,000 a year the plant spent on couriers; repeat orders since.
-- Kept a customer from switching gear reducer brands by showing the configuration was the real problem, earning the trust that kept the account.
+- Kept a customer from switching gear reducer brands and scrapping multiple gearboxes by showing the configuration was the real problem, saving them thousands.
 - Brought vendor-managed fastener inventory to a limestone mine: one department first, two more asked for it, and it now runs as a test in a small division before a larger one.
 - Take two to three after-hours calls a month and arrange two to three same-day couriers a month to keep customers running.
 - Trained three reps in territory planning and cold calling; built quoting and itinerary tools other reps use.
