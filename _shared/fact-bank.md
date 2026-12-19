@@ -44,7 +44,8 @@ Customers are described by type, never named. Add or change facts via `skills/up
 
 ## Scope and numbers (current role)
 - F-SALES-01 Sales, Annual Forecasting Dashboard (pulled 11-25-2026): $3,035,262 for 11-01-2025 to
-  10-31-2026, up from $2,252,974 the 12 months before (+35%). [verified] Write "about $3 million."
+  10-31-2026, up from $2,252,974 the 12 months before (+35%). [verified] Write "about $3 million" or
+  "over $3 million" ($3.04M; Tobi chose "over" for the Henkel letter, 12-15-2026).
   Through Q3 calendar 2026: $2.35M vs. $1.71M in 2025. Top 10 accounts are about 72% of sales.
   The roll-neck order (F-SALES-08) invoiced 04-2024, outside both windows, so the 35% is clean. [verified]
 - F-SALES-02 Dashboard count (11-25-2026, last 12 months): 191 accounts listed; 74 bought (16 of them
@@ -68,7 +69,7 @@ Customers are described by type, never named. Add or change facts via `skills/up
 - F-SALES-06 Good at cold calling; dislikes parts of the process. [verified] (context, not resume wording)
 - F-SALES-07 Territory sales: just under $500,000 when Tobi took it over in 2016 (about $489,000),
   about $3.0M for the 12 months to 10-31-2026 (F-SALES-01). About 6x. [verified]
-  Write "grew territory sales from under $500,000 to about $3 million."
+  Write "grew territory sales from under $500,000 to about $3 million" ("over $3 million" also OK).
   Reassigned accounts: a few were handed to him after 2016 and he has grown them too. The 4 that
   move the numbers: $566,368 in 2026 (year to date, 11-2026) and $619,422 in 2025. Two swing a lot
   year to year by their nature; two hold steady at about $30,000 and $60,000. [verified — Tobi, 11-25-2026]

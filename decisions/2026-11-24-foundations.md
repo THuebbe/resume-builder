@@ -40,3 +40,8 @@ Settled while building the first resumes (TE Connectivity screen, Stellar Energy
 
 ## 12-15-2026 — Bold claims rule
 Tobi: bold claims are fine if backable. Writers may propose claims beyond the fact bank by asking "Would it be true if I said '[claim]'?" and log yes answers. Small counts may be written as "multiple" when an exact number undersells. Recorded in `_shared/voice.md`.
+
+## 12-18-2026 — "over $3 million" allowed
+GAF blind review flagged "over $3 million" against the fact bank's "about $3 million." The figure is
+$3,035,262, and Tobi picked "over $3 million" himself in the Henkel letter (12-15-2026). Fact bank now
+allows either wording.
