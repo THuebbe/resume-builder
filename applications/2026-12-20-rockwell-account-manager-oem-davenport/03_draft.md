@@ -9,13 +9,13 @@ thuebbe08@gmail.com | linkedin.com/in/tobi-huebbe
 TECHNICAL SALES | OEM AND MRO ACCOUNTS, VALUE SELLING
 
 PROFESSIONAL SUMMARY
-Technical sales professional with 10 years in outside sales and 15 years with Standard Bearings, an industrial distributor in the Davenport market. Grew an Iowa and Illinois territory about sixfold through prospecting and cold calling, met sales goal each of the last two years and grew 35% in the last 12 months. Gets parts specified into machine builders' designs and sells on uptime and ROI to engineers and plant managers.
+Technical sales professional with 10 years in outside sales and 15 years with Standard Bearings, an industrial distributor in the Davenport market. Grew an Iowa and Illinois territory from under $500,000 to over $3 million through prospecting and cold calling, and hit forecast each of the last two years, the latest with 35% growth. Gets parts specified into machine builders' designs and sells on uptime and ROI to engineers and plant managers.
 
 AREAS OF EXPERTISE
 New Business Development | Territory Management | Machine Builder Accounts | Product Specification | Value Selling | Industrial Distribution Sales | Key Account Growth | Pipeline and Forecasting | Account Management | Power Transmission | Quotes and Proposals | Hydraulic and Pneumatic Systems | Competitive Interchanges | Plant Floor Troubleshooting | CRM and Activity Logging | Consultative Selling
 
 CAREER HIGHLIGHTS
-Territory growth: Grew territory sales from under $500,000 in 2016 to over $3 million. Opened more than 50 of today's active accounts; they produce about 75% of sales and grew 53% in the last 12 months.
+New business: Opened more than 50 of today's active accounts, including 6 new accounts over $3,000 each in 2026; they produce about 75% of sales and grew 53% in the last 12 months.
 OEM specification: Specified an upgraded bearing, with a different seal and grease fill, for an agricultural OEM: about 100,000 bearings and $220,000 a year.
 Largest order: Got a vendor to start making a better-designed roll-neck bearing whose failure does less damage; won a $363,000 order, delivered about three months sooner and over $200,000 under the competing price.
 

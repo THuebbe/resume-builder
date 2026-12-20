@@ -89,9 +89,12 @@ Customers are described by type, never named. Add or change facts via `skills/up
 - F-SALES-10 Gross margin on his territory: 29.4% (11-2024 to 10-2025), 28.6% (11-2025 to 10-2026); through Q3: 29.9% (2025), 29.1% (2026). [verified — Tobi, 11-25-2026]
   Company average unknown (he guesses 22–25%); never claim "above average."
   Decision 11-25-2026: margin stays off resumes; use it in interviews only.
-- F-SALES-24 Goal attainment: finished both of the last two years right at his forecast, about 100%
-  of sales goal (Tobi, 12-20-2026). [verified] Write "met sales goal each of the last two years"
-  or "100% of goal." Never "exceeded goal."
+- F-SALES-24 Forecast accuracy (Tobi, 12-20-2026): finished both of the last two years right at his own
+  forecast. How goals worked: he forecast his territory, reviewed it with management, and bonus goals
+  were set from it in 4 tiers; 100% of forecast was the lowest tier. Starting 2026 that bonus was
+  replaced by a new-account bonus: 5/10/15/20 new active accounts reaching $3,000 in sales. He hit the
+  first tier in 2026 with 6. [verified] Write "hit forecast each of the last two years" and "6 new
+  accounts over $3,000 each in 2026." Never "exceeded goal," "top tier," or a tier number on a resume.
 - F-SALES-11 Comp plan: sales and GP goals; bonus based on new customers opened, starting 2026.
   No contests or awards; no rankings shared. [verified] (context only)
 - F-SALES-12 Lost accounts: one at $200,000–250,000 when the manufacturer took it direct; one at

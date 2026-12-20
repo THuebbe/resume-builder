@@ -250,3 +250,4 @@ Do not add, whatever the questions turn up: executive/VP selling, Allen-Bradley 
 - 12-20-2026: Tobi changed the summary to "engineers and plant managers" and approved it as true (logged under F-SALES-23).
 - 12-20-2026: F-TECH-15 added (prox sensors, limit switches); the drives and controls line now lists sensing and safety items.
 - 12-20-2026: F-SALES-24 added (met sales goal two years running). Summary updated; "mostly through accounts opened by" became "through prospecting and cold calling" (F-SALES-05) to fit.
+- 12-20-2026: F-SALES-24 rewritten with Tobi's explanation of the goal and bonus plan. The summary now says "hit forecast" (not "met sales goal"). Highlight 1 became "New business" with 6 new accounts over $3,000 in 2026; the $3M figure moved into the summary.
