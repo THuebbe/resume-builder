@@ -240,6 +240,14 @@ Customers are described by type, never named. Add or change facts via `skills/up
   systems for a few dump hoppers, presses and other systems. [verified — Tobi, 12-20-2026]
   Write "specify and size hydraulic power units, pumps, cylinders and valves" and "systems including
   dump hoppers and presses." Still no results claimed.
+  Mobile saw detail: a customer was designing a mobile saw to cut aluminum scrap and asked Tobi to help
+  spec many of its parts, including the hydraulic system that raises and lowers the blade platform. He
+  gathered the application details, calculated cylinder size and HPU requirements, and selected valves,
+  hoses and accessories; Standard Bearings' fluid power specialists checked and approved it. The first
+  saw worked well enough that the customer's own customer ordered a second. [verified — Tobi, 12-20-2026]
+  May write "sized the cylinder and power unit for a mobile scrap saw's blade lift; the builder's
+  customer ordered a second saw." Whether the builder bought the hydraulics through Standard Bearings
+  (a hydraulic OEM sale) [confirm — asked 12-20-2026]; until confirmed, the Do-not-claim line stands.
 - F-TECH-15 Reads hydraulic schematics (circuit drawings) to work out what a system does or what part
   it needs. [verified — Tobi, 12-19-2026] Hasn't claimed system-level troubleshooting beyond the field
   problems in F-TECH-04.
