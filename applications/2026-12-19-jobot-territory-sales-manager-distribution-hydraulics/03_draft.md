@@ -22,7 +22,7 @@ Largest order: Got a vendor to start making a better-designed roll-neck bearing 
 PROFESSIONAL EXPERIENCE
 Outside Sales Representative, Standard Bearings, Davenport, IA | April 2016 – Present
 Run an Iowa and Illinois territory for a power transmission and fluid power distributor, selling to plant (MRO) and OEM customers.
-- Specify and size hydraulic components such as power units, pumps, cylinders or valves, and read hydraulic schematics; sized the hydraulic power unit for a mobile saw's lift assembly.
+- Specify and size hydraulic power units, pumps, cylinders and valves and read hydraulic schematics, on systems including dump hoppers, presses and a mobile saw's lift assembly.
 - Set up in-house hydraulic hose crimping at three customer plants that had none, so they could build assemblies on site and react faster to failures; trained their staff on the crimpers.
 - Supply hydraulic hose and fittings for plant equipment and various types of mobile equipment, and have sold hydraulic filters; ID fittings in the field with thread and seat gauges.
 - Trained at least four coworkers on the product lines and three reps in territory planning and cold calling; built quoting and itinerary tools other reps use.

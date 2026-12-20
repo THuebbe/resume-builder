@@ -236,6 +236,10 @@ Customers are described by type, never named. Add or change facts via `skills/up
   Example: sized the hydraulic power unit (HPU) for the lift assembly on a mobile saw. Outcome not
   given. [verified — Tobi, 12-19-2026] Write "sized the hydraulic power unit for a mobile saw's lift
   assembly"; don't claim install or results until he says.
+  Has done or helped with all four (power units, pumps, cylinders, valves), and has worked on hydraulic
+  systems for a few dump hoppers, presses and other systems. [verified — Tobi, 12-20-2026]
+  Write "specify and size hydraulic power units, pumps, cylinders and valves" and "systems including
+  dump hoppers and presses." Still no results claimed.
 - F-TECH-15 Reads hydraulic schematics (circuit drawings) to work out what a system does or what part
   it needs. [verified — Tobi, 12-19-2026] Hasn't claimed system-level troubleshooting beyond the field
   problems in F-TECH-04.

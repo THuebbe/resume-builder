@@ -255,4 +255,5 @@ Page 1 is at 99%; after applying, re-render and check fit in stage 05.
 - Applied: 1 (filters split from hose), 2 (title "Hydraulics and Industrial Distribution"; expertise "Industrial Distribution"), 3 ("such as … or valves"), 4 (presentations separated from customer training), 5 ("prospecting and cold calling"), 8 ("Hydraulic Circuits and Schematics"), 9 ("Associate of Science (A.S.)").
 - Not applied: 6 and 7 (summary and highlight already truthful and fit the page); 10 (Customer Relationships pushed Areas of Expertise to four badly justified lines); 11 (style only).
 - Logged for Tobi, not on the resume: travel volume, home-based schedule, a joint call with a manufacturer's application engineer, product feedback to a manufacturer, presentation audience, all four hydraulic component types.
+- 12-20-2026: Tobi confirmed all four component types and systems on dump hoppers and presses (F-TECH-14); hydraulics bullet updated, fix 3 reversed.
 - Re-render: page 1 99%, page 2 82%, no short last lines.
