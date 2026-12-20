@@ -247,3 +247,4 @@ Do not add, whatever the questions turn up: executive/VP selling, Allen-Bradley 
 - 10 and 12: skipped; space.
 - Questions Q3–Q7 go to Tobi.
 - Render: page 1 at 99%, page 2 at 84%, no widows. Check: passes. No truth items are open.
+- 12-20-2026: Tobi changed the summary to "engineers and plant managers" and approved it as true (logged under F-SALES-23).

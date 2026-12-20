@@ -380,6 +380,7 @@ Customers are described by type, never named. Add or change facts via `skills/up
   "multiple machine builders and fab shops" until he counts them.
 - F-SALES-23 Has met with plant managers and other senior plant leaders as part of a sale. [verified —
   Tobi, 12-20-2026] Write "plant managers"; never "C-suite" or "executive sponsor."
+  Tobi approved 12-20-2026: "sells on uptime and ROI to engineers and plant managers."
 - **F-STORY-21 Ag OEM bearing upgrade.** An agricultural OEM bought a standard 6203 from Standard
   Bearings; they wanted better performance, so Tobi specified a bearing with a different seal and grease
   fill for the application. About 100,000 bearings a year at just over $2 each, about $220,000 a year
