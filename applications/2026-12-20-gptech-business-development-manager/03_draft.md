@@ -22,6 +22,7 @@ Ag equipment maker: Specified a bearing with a different seal and grease fill to
 PROFESSIONAL EXPERIENCE
 Outside Sales Representative, Standard Bearings, Davenport, IA | April 2016 – Present
 Run an Iowa and Illinois B2B territory for an industrial distributor, selling to agricultural cooperatives and farmers and to industrial plants from food to mining.
+- Supply agricultural cooperatives with bearings, drive and conveyor belts, drag chain and gearboxes.
 - Since Standard Bearings became an authorized Dodge distributor, moved a growing share of gearbox, bearing and coupling sales to Dodge through plant specifications and competitive interchanges.
 - Got a vendor to start making a better-designed roll-neck bearing whose failure does less damage; won a $363,000 order, delivered about three months sooner and over $200,000 under the competing price.
 - Turned a same-day emergency part into repeat orders at a container plant: it was running within hours, and the meeting it earned uncovered about $25,000 a year the plant spent on couriers.

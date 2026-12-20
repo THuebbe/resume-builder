@@ -131,7 +131,10 @@ Customers are described by type, never named. Add or change facts via `skills/up
 - F-MKT-06 Agriculture (Tobi, 12-20-2026): sells to two agricultural cooperatives and an agribusiness
   (names in Tobi's records only, never in the repo or on a resume), plus several farmers who buy at the
   branch counter. Calls on a couple of ethanol plants, no sales yet. [verified] Write "agricultural
-  cooperatives and farmers." Never claim ethanol customers or sales. What he sells them: not yet given.
+  cooperatives and farmers." Never claim ethanol customers or sales.
+  Sells the co-ops bearings, drive belts, conveyor belts, drag chain, gearboxes and most other parts
+  they use (Tobi, 12-20-2026). Write "bearings, belts, drag chain and gearboxes for agricultural
+  cooperatives." "Grain handling" only if Tobi confirms that is what the parts go on.
 - F-SALES-19 Works with safety coordinators and facility managers as well as maintenance.
   [verified — Tobi, 12-08-2026]
 

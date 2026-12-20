@@ -364,3 +364,4 @@ At a $130K–170K base, he will be up against candidates who have done both.
 - Questions 8, 10 and 11 go to Tobi. Nothing is claimed until he answers.
 - 12: render passed. Page 1 at 97%, page 2 at 84%, no widows. Google Sheets and the Fusion prints detail were cut from Tools to fit.
 - Check: passes. No truth items are open.
+- 12-20-2026: Tobi answered Q8 (F-MKT-06 updated). Added the co-op supply bullet as the first bullet, worded to the fact. No grain-handling claim.
