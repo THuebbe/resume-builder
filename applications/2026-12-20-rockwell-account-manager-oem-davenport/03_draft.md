@@ -48,7 +48,7 @@ Custom knife gate, limestone mine. Standard knife gates jammed on rock under a f
 
 TECHNICAL SKILLS
 Sales: Territory planning, cold calling, plant surveys, quoting, bills of materials for machine builders
-Drives and controls: VFDs (LS Electric, Leeson, Toshiba, SEW-EURODRIVE), Dart controls, motors, PLC basics
+Drives and controls: VFDs (LS Electric, Leeson, Toshiba, SEW-EURODRIVE), Dart controls, proximity sensors, limit switches, safety interlocks, encoders, motors, PLC basics
 Mechanical: Mounted bearings, gear reducers and gearmotors, couplings, belt drives, conveyors, seals
 Fluid power: Hydraulic power units, pumps, cylinders, valves, hose and fittings; pneumatic FRLs, valves and cylinders
 Tools: Epicor P21 (CRM, quotes, activity logging), Microsoft 365, Excel and VBA, Fusion 360 CAD (prints for customers and machine shops)

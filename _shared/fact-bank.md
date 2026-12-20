@@ -195,6 +195,10 @@ Customers are described by type, never named. Add or change facts via `skills/up
   that the branch is up significantly and he's very happy with its performance. No dollar figures yet.
   [verified — Tobi, 12-04-2026] Write "moved a growing share … to Dodge"; never quote the rep or a percent.
 - F-TECH-10 Motion controllers / servos. [confirm — asked 11-25-2026, not answered]
+- F-TECH-15 Sensing and controls: has specified Telco proximity sensors and several brands of limit
+  switches, and likely other items not yet named (Tobi, 12-20-2026). [verified] With F-STORY-05
+  (encoder) and F-STORY-23 (Schmersal interlocks), may write "proximity sensors, limit switches,
+  safety interlocks and encoders."
 - F-TECH-05 Chillers: "maybe indirectly." [confirm — do not claim until he names what he supplied]
 - F-TECH-06 Electrical connectors, wire and cable, relays. [confirm — no evidence; treated as a gap]
 
@@ -377,7 +381,7 @@ Customers are described by type, never named. Add or change facts via `skills/up
   mobile saw circuit (F-TECH-14).
 - F-MKT-07 Machine builders: sells to about a dozen or more fab shops and builders that make equipment,
   most not at a repeating-OEM level (Tobi's estimate, 12-20-2026; exact count needs his list). Write
-  "multiple machine builders and fab shops" until he counts them.
+  "multiple machine builders and fab shops" until he counts them. He prefers to keep "multiple" (12-20-2026).
 - F-SALES-23 Has met with plant managers and other senior plant leaders as part of a sale. [verified —
   Tobi, 12-20-2026] Write "plant managers"; never "C-suite" or "executive sponsor."
   Tobi approved 12-20-2026: "sells on uptime and ROI to engineers and plant managers."

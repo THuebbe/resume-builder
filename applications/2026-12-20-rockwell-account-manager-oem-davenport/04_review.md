@@ -248,3 +248,4 @@ Do not add, whatever the questions turn up: executive/VP selling, Allen-Bradley 
 - Questions Q3–Q7 go to Tobi.
 - Render: page 1 at 99%, page 2 at 84%, no widows. Check: passes. No truth items are open.
 - 12-20-2026: Tobi changed the summary to "engineers and plant managers" and approved it as true (logged under F-SALES-23).
+- 12-20-2026: F-TECH-15 added (prox sensors, limit switches); the drives and controls line now lists sensing and safety items.
