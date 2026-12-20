@@ -430,7 +430,8 @@ Customers are described by type, never named. Add or change facts via `skills/up
   far. [verified — Tobi, 12-07-2026] Resume-safe: "helped peers adopt AI sales role-play training."
   Not: "led," "designed the program," or "trained reps with AI" (not yet).
 - F-LEAD-10 Built an AI sales role-play practice tool in two versions, Microsoft Copilot and Claude.
-  [verified — Tobi, 12-18-2026] Not yet piloted with other reps.
+  [verified — Tobi, 12-18-2026] Not yet piloted with other reps. Write "built an AI sales role-play
+  practice tool (Copilot and Claude versions)." Never "rolled out," "adopted" or "used by the team."
 - F-LEAD-11 Product training for coworkers: has trained at least four coworkers across "a little bit of
   everything we sell." [verified — Tobi, 12-19-2026] Write "trained at least four coworkers on the
   product lines"; separate from the sales-skills training in F-LEAD-01 (don't add the counts).
@@ -442,8 +443,7 @@ Customers are described by type, never named. Add or change facts via `skills/up
   "presented to large groups, bringing in product specialists" (audience not stated; don't say
   "customer groups" until he does); never "frequent speaker."
 - F-LEAD-14 Manufacturer reps rarely ride along with him. [verified — Tobi, 12-19-2026] Interview and
-  cover-letter angle only (he knows what a manufacturer rep has to do to earn a distributor's attention). Write "built an AI sales role-play
-  practice tool (Copilot and Claude versions)." Never "rolled out," "adopted" or "used by the team."
+  cover-letter angle only (he knows what a manufacturer rep has to do to earn a distributor's attention).
 
 ## Side work (use with discretion)
 - F-SIDE-01 YardCard Elite: multi-tenant SaaS for yard-sign rental agencies (Next.js, Supabase,
