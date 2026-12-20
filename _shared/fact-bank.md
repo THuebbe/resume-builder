@@ -183,6 +183,8 @@ Customers are described by type, never named. Add or change facts via `skills/up
   three years (conservative). Not his main line. Has sold a couple of SEW-EURODRIVE units. Early on,
   sized Leeson and Toshiba drives. Example: VFDs for a 25 HP and a 50 HP pump motor. [verified — Tobi, 11-25-2026] Write "sized and sold VFDs" — never
   "drives specialist."
+  Also specified LS Electric drives, Dart controls and Leeson VFDs, among others (Tobi, 12-20-2026).
+  Never Allen-Bradley: Standard Bearings isn't a direct Rockwell distributor.
 - F-TECH-11 Pneumatics: specifies FRLs, valves, cylinders and more; can calculate air flow needs from
   application requirements; company specialists handle heavy engineering or check his work. Brands sold:
   Numatics, Festo, Clippard, Fabco, Hyvair, StarCyl, Pneumatic C&C, Polyconn, Vacuforce, SMC, CKD,
@@ -369,7 +371,15 @@ Customers are described by type, never named. Add or change facts via `skills/up
   [verified count floor; approx range] Write "at least six" and "$12,000–20,000."
 
 - F-STORY-20 Has specified a long list of products over the years, including some at the OEM level.
-  [verified — Tobi, 12-04-2026; specific OEM examples not yet given]
+  [verified — Tobi, 12-04-2026] Design-in confirmed 12-20-2026: has had parts specified into OEM and
+  machine-builder designs. Examples: F-STORY-21 (ag OEM bearing), F-STORY-22 (concrete pipe plant OEM
+  chain), F-STORY-23 (machine-build department interlock standard), F-STORY-24 (fab shop BOMs) and the
+  mobile saw circuit (F-TECH-14).
+- F-MKT-07 Machine builders: sells to about a dozen or more fab shops and builders that make equipment,
+  most not at a repeating-OEM level (Tobi's estimate, 12-20-2026; exact count needs his list). Write
+  "multiple machine builders and fab shops" until he counts them.
+- F-SALES-23 Has met with plant managers and other senior plant leaders as part of a sale. [verified —
+  Tobi, 12-20-2026] Write "plant managers"; never "C-suite" or "executive sponsor."
 - **F-STORY-21 Ag OEM bearing upgrade.** An agricultural OEM bought a standard 6203 from Standard
   Bearings; they wanted better performance, so Tobi specified a bearing with a different seal and grease
   fill for the application. About 100,000 bearings a year at just over $2 each, about $220,000 a year
@@ -488,7 +498,7 @@ Customers are described by type, never named. Add or change facts via `skills/up
   Electrical connector/wire sales. Savings from the NEMA adapter recommendation (F-STORY-02); avoided-switch savings are OK (F-STORY-25).
 - Hydraulic OEM sales (no true OEM buys hydraulic hose/components from him, 12-07-2026). A custom machine
   builder's mobile saw circuit is the one exception; call it a machine builder, not an OEM (F-TECH-14).
-- OEM design-in wins (parts written onto a customer's drawing) — unless confirmed.
+- OEM design-in wins: confirmed generally 12-20-2026 (see F-STORY-20). Claim only the listed examples.
 - Chillers — unless he names what he supplied.
 - 212 or 180 "active" accounts (use about 75 active). Any number not in this file.
 - The largest account's name, or the aluminum casting plant's name.
