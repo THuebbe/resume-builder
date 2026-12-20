@@ -365,3 +365,4 @@ At a $130K–170K base, he will be up against candidates who have done both.
 - 12: render passed. Page 1 at 97%, page 2 at 84%, no widows. Google Sheets and the Fusion prints detail were cut from Tools to fit.
 - Check: passes. No truth items are open.
 - 12-20-2026: Tobi answered Q8 (F-MKT-06 updated). Added the co-op supply bullet as the first bullet, worded to the fact. No grain-handling claim.
+- 12-20-2026: Tobi confirmed the co-op parts go on grain-handling equipment. Added it to the summary, the first bullet and a "Grain Handling Parts" tag. Cut the "one plant to three" clause from the summary; the Share-of-wallet highlight already covers it.

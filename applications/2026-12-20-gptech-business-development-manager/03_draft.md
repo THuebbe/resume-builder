@@ -9,10 +9,10 @@ thuebbe08@gmail.com | linkedin.com/in/tobi-huebbe
 BUSINESS DEVELOPMENT | NEW BUSINESS AND ACCOUNT GROWTH
 
 PROFESSIONAL SUMMARY
-Outside sales professional with 10 years building a territory and 15 years inside a distribution sales model at Standard Bearings, an industrial distributor. Grew an Iowa and Illinois territory about sixfold since 2016, mostly through new accounts opened by cold calling, and increased sales 35% in the last year. Sells to agricultural cooperatives, farmers and industrial plants, and has grown single customers from one plant to three.
+Outside sales professional with 10 years building a territory and 15 years inside a distribution sales model at Standard Bearings, an industrial distributor. Grew an Iowa and Illinois territory about sixfold since 2016, mostly through new accounts opened by cold calling, and increased sales 35% in the last year. Supplies grain-handling parts to agricultural cooperatives and sells to farmers and industrial plants.
 
 AREAS OF EXPERTISE
-New Business Development | Consultative Selling | Territory Management | Cold Calling | Value Selling | Share of Wallet Growth | Industrial Distribution Sales | Key Account Growth | Competitive Interchanges | Pipeline and Forecasting | Cross-Functional Coordination | Plant Floor Troubleshooting | Sales Mentoring | Quotes and Proposals | Account Retention and Expansion | CRM and Activity Logging
+New Business Development | Consultative Selling | Territory Management | Cold Calling | Value Selling | Share of Wallet Growth | Industrial Distribution Sales | Key Account Growth | Competitive Interchanges | Pipeline and Forecasting | Cross-Functional Coordination | Plant Floor Troubleshooting | Sales Mentoring | Grain Handling Parts | Account Retention and Expansion | CRM and Activity Logging
 
 CAREER HIGHLIGHTS
 Territory growth: Grew territory sales from under $500,000 in 2016 to over $3 million. Opened more than 50 of today's active accounts; they produce about 75% of sales and grew 53% in the last 12 months.
@@ -22,7 +22,7 @@ Ag equipment maker: Specified a bearing with a different seal and grease fill to
 PROFESSIONAL EXPERIENCE
 Outside Sales Representative, Standard Bearings, Davenport, IA | April 2016 – Present
 Run an Iowa and Illinois B2B territory for an industrial distributor, selling to agricultural cooperatives and farmers and to industrial plants from food to mining.
-- Supply agricultural cooperatives with bearings, drive and conveyor belts, drag chain and gearboxes.
+- Supply bearings, belts, drag chain and gearboxes for grain-handling equipment at agricultural cooperatives.
 - Since Standard Bearings became an authorized Dodge distributor, moved a growing share of gearbox, bearing and coupling sales to Dodge through plant specifications and competitive interchanges.
 - Got a vendor to start making a better-designed roll-neck bearing whose failure does less damage; won a $363,000 order, delivered about three months sooner and over $200,000 under the competing price.
 - Turned a same-day emergency part into repeat orders at a container plant: it was running within hours, and the meeting it earned uncovered about $25,000 a year the plant spent on couriers.

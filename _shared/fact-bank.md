@@ -134,7 +134,9 @@ Customers are described by type, never named. Add or change facts via `skills/up
   cooperatives and farmers." Never claim ethanol customers or sales.
   Sells the co-ops bearings, drive belts, conveyor belts, drag chain, gearboxes and most other parts
   they use (Tobi, 12-20-2026). Write "bearings, belts, drag chain and gearboxes for agricultural
-  cooperatives." "Grain handling" only if Tobi confirms that is what the parts go on.
+  cooperatives." Confirmed 12-20-2026: the parts go on
+  their grain-handling equipment (elevator legs, drag conveyors, dryers). May write "grain handling."
+  Still never claim selling grain systems (bins, dryers) themselves.
 - F-SALES-19 Works with safety coordinators and facility managers as well as maintenance.
   [verified — Tobi, 12-08-2026]
 
