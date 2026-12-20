@@ -128,6 +128,10 @@ Customers are described by type, never named. Add or change facts via `skills/up
   supplier (Keokuk) and the spark plug maker, which he calls "automotive adjacent." [verified]
   Write "an automotive parts supplier"; don't claim DC or cold-storage accounts as a market he sells
   heavily into ("occasional").
+- F-MKT-06 Agriculture (Tobi, 12-20-2026): sells to two agricultural cooperatives and an agribusiness
+  (names in Tobi's records only, never in the repo or on a resume), plus several farmers who buy at the
+  branch counter. Calls on a couple of ethanol plants, no sales yet. [verified] Write "agricultural
+  cooperatives and farmers." Never claim ethanol customers or sales. What he sells them: not yet given.
 - F-SALES-19 Works with safety coordinators and facility managers as well as maintenance.
   [verified — Tobi, 12-08-2026]
 
