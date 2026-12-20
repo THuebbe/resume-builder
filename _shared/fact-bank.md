@@ -230,6 +230,7 @@ Customers are described by type, never named. Add or change facts via `skills/up
   Hose lines sold: Gates, Continental, Parker, and Weatherhead (through Kimball Midwest). Hose and
   fittings on his accounts about $25,000–100,000 a year. [approx — don't put a number on the resume]
   No OEM or machine-builder customers buy hydraulic hose or components from him. [verified — 12-07-2026]
+  Exception (12-20-2026): a custom machine and fab shop bought a full hydraulic circuit for a mobile scrap saw (F-TECH-14).
 - F-TECH-14 Hydraulic systems: has specified or sized power units, pumps, cylinders or valves for
   hydraulic systems (not only replacements). [verified — Tobi, 12-07-2026] Write "specify and size
   hydraulic components"; no specific system story yet.
@@ -246,8 +247,10 @@ Customers are described by type, never named. Add or change facts via `skills/up
   hoses and accessories; Standard Bearings' fluid power specialists checked and approved it. The first
   saw worked well enough that the customer's own customer ordered a second. [verified — Tobi, 12-20-2026]
   May write "sized the cylinder and power unit for a mobile scrap saw's blade lift; the builder's
-  customer ordered a second saw." Whether the builder bought the hydraulics through Standard Bearings
-  (a hydraulic OEM sale) [confirm — asked 12-20-2026]; until confirmed, the Do-not-claim line stands.
+  customer ordered a second saw." The customer is a machine and fabrication shop (Tobi: "OEM-like, but I
+  don't know if I'd call them an OEM. Same sales cycle though."); they bought the whole circuit's
+  components through Standard Bearings and built the machine. [verified — Tobi, 12-20-2026]
+  Write "a custom machine builder"; may say "same sales cycle as an OEM" in interviews. Never "OEM account".
 - F-TECH-15 Reads hydraulic schematics (circuit drawings) to work out what a system does or what part
   it needs. [verified — Tobi, 12-19-2026] Hasn't claimed system-level troubleshooting beyond the field
   problems in F-TECH-04.
@@ -483,7 +486,8 @@ Customers are described by type, never named. Add or change facts via `skills/up
 ## Do not claim
 - A bachelor's degree. Salesforce. Data center sales experience or data center training.
   Electrical connector/wire sales. Savings from the NEMA adapter recommendation (F-STORY-02); avoided-switch savings are OK (F-STORY-25).
-- Hydraulic OEM sales (no OEM buys hydraulic hose/components from him, 12-07-2026).
+- Hydraulic OEM sales (no true OEM buys hydraulic hose/components from him, 12-07-2026). A custom machine
+  builder's mobile saw circuit is the one exception; call it a machine builder, not an OEM (F-TECH-14).
 - OEM design-in wins (parts written onto a customer's drawing) — unless confirmed.
 - Chillers — unless he names what he supplied.
 - 212 or 180 "active" accounts (use about 75 active). Any number not in this file.
