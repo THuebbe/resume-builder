@@ -250,6 +250,10 @@ Customers are described by type, never named. Add or change facts via `skills/up
 - F-TECH-17 Mobile equipment: supplies hydraulic hose for various types of mobile equipment; mostly
   hose, not components. [verified — Tobi, 12-19-2026] Write "hydraulic hose for mobile equipment";
   still no hydraulic OEM sales (Do-not-claim).
+  Off-highway exposure: has supplied parts for farm implements (through farmers), asphalt machines,
+  concrete saws, clamshell cranes at sand and gravel pits, and forklifts. Not expert on any one machine;
+  confident he can get up to speed quickly. [verified — Tobi, 12-20-2026] Write "supplied parts for
+  farm, paving, sand-and-gravel and material-handling equipment"; never "off-highway specialist" or OEM.
 - F-EDU-04 Data-center-specific product training. No manufacturer named when asked 11-25-2026. [confirm — do not use]
 - F-EDU-07 WEG drives course (VFDs). [verified — Tobi, 11-25-2026]
 - F-EDU-08 Dodge product training: several lunch-and-learns, seminars and online sessions on Dodge
