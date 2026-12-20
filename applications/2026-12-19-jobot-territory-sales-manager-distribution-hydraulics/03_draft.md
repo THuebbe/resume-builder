@@ -6,13 +6,13 @@ TOBI HUEBBE
 West Branch, IA | 319-499-2608
 thuebbe08@gmail.com | linkedin.com/in/tobi-huebbe
 
-TERRITORY SALES | HYDRAULICS AND DISTRIBUTION CHANNEL SALES
+TERRITORY SALES | HYDRAULICS AND INDUSTRIAL DISTRIBUTION
 
 PROFESSIONAL SUMMARY
-Technical sales professional with 10 years in outside sales and 15 years with Standard Bearings, a power transmission and fluid power distributor. Grew an Iowa and Illinois territory from under $500,000 to about $3 million, mostly through accounts opened by cold calling, and increased sales 35% in the last year. Knows the distribution channel from the inside; reads hydraulic schematics and sizes hydraulic components.
+Technical sales professional with 10 years in outside sales and 15 years with Standard Bearings, a power transmission and fluid power distributor. Grew an Iowa and Illinois territory from under $500,000 to about $3 million, mostly through accounts opened by prospecting and cold calling, and increased sales 35% in the last year. Knows the distribution channel from the inside; reads hydraulic schematics and sizes hydraulic components.
 
 AREAS OF EXPERTISE
-Distribution Channel Sales | Territory Development | Hydraulics | Fluid Power | New Business Development | Hydraulic Hose and Fittings | Product Application and Selection | Product Training | Quotes and Proposals | End-User Account Growth | Competitive Interchanges | Hydraulic Schematics | CRM (Epicor P21)
+Industrial Distribution | Territory Development | Hydraulics | Fluid Power | New Business Development | Hydraulic Hose and Fittings | Product Application and Selection | Product Training | Quotes and Proposals | End-User Account Growth | Competitive Interchanges | Hydraulic Circuits and Schematics | CRM (Epicor P21)
 
 CAREER HIGHLIGHTS
 Territory growth: Grew territory sales from under $500,000 in 2016 to about $3 million. Opened more than 50 of today's active accounts; they produce about 75% of sales and grew 53% in the last 12 months.
@@ -22,11 +22,11 @@ Largest order: Got a vendor to start making a better-designed roll-neck bearing 
 PROFESSIONAL EXPERIENCE
 Outside Sales Representative, Standard Bearings, Davenport, IA | April 2016 – Present
 Run an Iowa and Illinois territory for a power transmission and fluid power distributor, selling to plant (MRO) and OEM customers.
-- Specify and size hydraulic components, including power units, pumps, cylinders and valves, and read hydraulic schematics; sized the hydraulic power unit for a mobile saw's lift assembly.
+- Specify and size hydraulic components such as power units, pumps, cylinders or valves, and read hydraulic schematics; sized the hydraulic power unit for a mobile saw's lift assembly.
 - Set up in-house hydraulic hose crimping at three customer plants that had none, so they could build assemblies on site and react faster to failures; trained their staff on the crimpers.
-- Supply hydraulic hose, fittings and filters for plant equipment and various types of mobile equipment; ID fittings in the field with thread and seat gauges.
+- Supply hydraulic hose and fittings for plant equipment and various types of mobile equipment, and have sold hydraulic filters; ID fittings in the field with thread and seat gauges.
 - Trained at least four coworkers on the product lines and three reps in territory planning and cold calling; built quoting and itinerary tools other reps use.
-- Train customer maintenance staff on bearings and other products; presented to large groups, bringing in product specialists, and set up multiple manufacturer-led lunch-and-learns.
+- Set up multiple manufacturer-led lunch-and-learns and train customer maintenance staff on bearings and other products; have presented to large groups, bringing in product specialists.
 - Specified an upgraded bearing, with a different seal and grease fill, for an agricultural OEM: about 100,000 bearings and $220,000 a year.
 - Turned a same-day emergency part into a new account: the plant was running within hours, and the meeting it earned uncovered about $25,000 a year the plant spent on couriers.
 
@@ -52,11 +52,11 @@ Field: Pressure gauges, RPM gauge, belt tension gauges, thermal gun, basic beari
 Tools: Epicor P21 (CRM, quotes, activity logging), annual account forecasting, Microsoft 365, Google Sheets, Excel with VBA, Fusion 360 CAD
 
 EDUCATION AND TRAINING
-- A.S., Engineering, Eastern Iowa Community Colleges
+- Associate of Science (A.S.), Engineering, Eastern Iowa Community Colleges
 - Continental 200 Series training, a week-long course including hydraulic and industrial hose
 - Manufacturer product training from Gates, Fenner, Global O-Ring and Seal and Dodge; WEG drive training
 - MSHA Part 48 miner training, surface and underground; many customer plant safety orientations
 
 ---
 ## Fit note
-Playwright render, Archivo and IBM Plex Mono loaded: page 1 99%, page 2 82%. No short last lines. Expertise lines balanced; pdftotext reads each as one clean line.
+Playwright render, Archivo and IBM Plex Mono loaded: page 1 99%, page 2 82% (post-review). No short last lines. Expertise lines balanced; pdftotext reads each as one clean line.
