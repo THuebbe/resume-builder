@@ -224,6 +224,19 @@ Customers are described by type, never named. Add or change facts via `skills/up
 - F-TECH-14 Hydraulic systems: has specified or sized power units, pumps, cylinders or valves for
   hydraulic systems (not only replacements). [verified — Tobi, 12-07-2026] Write "specify and size
   hydraulic components"; no specific system story yet.
+  Example: sized the hydraulic power unit (HPU) for the lift assembly on a mobile saw. Outcome not
+  given. [verified — Tobi, 12-19-2026] Write "sized the hydraulic power unit for a mobile saw's lift
+  assembly"; don't claim install or results until he says.
+- F-TECH-15 Reads hydraulic schematics (circuit drawings) to work out what a system does or what part
+  it needs. [verified — Tobi, 12-19-2026] Hasn't claimed system-level troubleshooting beyond the field
+  problems in F-TECH-04.
+- F-TECH-16 Hydraulic filters: sold them regularly to one customer until that customer's corporate
+  contract moved the business; now sporadic. Standard Bearings sells mobile filtration; Tobi has
+  learned about it but not sold it. [verified — Tobi, 12-19-2026] Write "sold hydraulic filters";
+  never claim filtration programs, oil analysis or mobile filtration sales.
+- F-TECH-17 Mobile equipment: supplies hydraulic hose for various types of mobile equipment; mostly
+  hose, not components. [verified — Tobi, 12-19-2026] Write "hydraulic hose for mobile equipment";
+  still no hydraulic OEM sales (Do-not-claim).
 - F-EDU-04 Data-center-specific product training. No manufacturer named when asked 11-25-2026. [confirm — do not use]
 - F-EDU-07 WEG drives course (VFDs). [verified — Tobi, 11-25-2026]
 - F-EDU-08 Dodge product training: several lunch-and-learns, seminars and online sessions on Dodge
@@ -404,7 +417,19 @@ Customers are described by type, never named. Add or change facts via `skills/up
   far. [verified — Tobi, 12-07-2026] Resume-safe: "helped peers adopt AI sales role-play training."
   Not: "led," "designed the program," or "trained reps with AI" (not yet).
 - F-LEAD-10 Built an AI sales role-play practice tool in two versions, Microsoft Copilot and Claude.
-  [verified — Tobi, 12-18-2026] Not yet piloted with other reps. Write "built an AI sales role-play
+  [verified — Tobi, 12-18-2026] Not yet piloted with other reps.
+- F-LEAD-11 Product training for coworkers: has trained at least four coworkers across "a little bit of
+  everything we sell." [verified — Tobi, 12-19-2026] Write "trained at least four coworkers on the
+  product lines"; separate from the sales-skills training in F-LEAD-01 (don't add the counts).
+- F-LEAD-12 Customer training: trains customer maintenance staff, mostly on bearings; informally on
+  lubricants, gearboxes and other products. No other formal training beyond F-TECH-13's crimpers.
+  [verified — Tobi, 12-19-2026] Write "train customer maintenance staff on bearings and other products."
+- F-LEAD-13 Presentations: has presented to a large group at work a few times (an introduction where he
+  brought in specialists), and several times outside work. [verified — Tobi, 12-19-2026] Write
+  "presented to large groups, bringing in product specialists" (audience not stated; don't say
+  "customer groups" until he does); never "frequent speaker."
+- F-LEAD-14 Manufacturer reps rarely ride along with him. [verified — Tobi, 12-19-2026] Interview and
+  cover-letter angle only (he knows what a manufacturer rep has to do to earn a distributor's attention). Write "built an AI sales role-play
   practice tool (Copilot and Claude versions)." Never "rolled out," "adopted" or "used by the team."
 
 ## Side work (use with discretion)

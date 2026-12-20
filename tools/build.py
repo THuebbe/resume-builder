@@ -1,7 +1,7 @@
 import re, sys, html, os, json
 RUN = os.environ["RUN"]
 TPL = "/home/claude/resume-builder/_shared/template"
-FONTS = "/tmp/claude-0/-home-claude/5663aa71-f616-5db0-94ef-e445fd158c92/scratchpad/fonts"
+FONTS = os.environ.get("FONTS", "/tmp/claude-0/-home-claude/5663aa71-f616-5db0-94ef-e445fd158c92/scratchpad/fonts")
 os.makedirs(RUN, exist_ok=True)
 E = html.escape
 MONO = "'IBM Plex Mono', Menlo, monospace"

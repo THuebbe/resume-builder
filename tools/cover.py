@@ -18,7 +18,7 @@ parts.append(f'<p style="margin: 22px 0 0; font-size: 14px; line-height: 1.5; fo
 body = "\n\n".join(parts)
 dc = t[:a] + body + "\n" + t[b:]
 open(out_dc, "w").write(dc)
-FONTS = "/tmp/claude-0/-home-claude/5663aa71-f616-5db0-94ef-e445fd158c92/scratchpad/fonts"
+FONTS = os.environ.get("FONTS", "/tmp/claude-0/-home-claude/5663aa71-f616-5db0-94ef-e445fd158c92/scratchpad/fonts")
 ff = f"""@font-face{{font-family:'Archivo';src:url('file://{FONTS}/fontsource-variable-archivo-5.3.0/files/archivo-latin-wdth-normal.woff2') format('woff2');font-weight:100 900;font-stretch:62% 125%}}
 """ + "".join(f"@font-face{{font-family:'IBM Plex Mono';src:url('file://{FONTS}/fontsource-ibm-plex-mono-5.3.0/files/ibm-plex-mono-latin-{w}-normal.woff2') format('woff2');font-weight:{w}}}\n" for w in (400,500,600))
 p = re.sub(r'<script.*?</script>', '', dc, flags=re.S)
