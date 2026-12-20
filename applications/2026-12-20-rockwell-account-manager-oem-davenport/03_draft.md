@@ -9,7 +9,7 @@ thuebbe08@gmail.com | linkedin.com/in/tobi-huebbe
 TECHNICAL SALES | OEM AND MRO ACCOUNTS, VALUE SELLING
 
 PROFESSIONAL SUMMARY
-Technical sales professional with 10 years in outside sales and 15 years with Standard Bearings, an industrial distributor in the Davenport market. Grew an Iowa and Illinois territory about sixfold, mostly through accounts opened by prospecting and cold calling, and increased sales 35% in the last 12 months. Gets parts specified into machine builders' designs and sells on uptime and ROI to engineers and plant managers.
+Technical sales professional with 10 years in outside sales and 15 years with Standard Bearings, an industrial distributor in the Davenport market. Grew an Iowa and Illinois territory about sixfold through prospecting and cold calling, met sales goal each of the last two years and grew 35% in the last 12 months. Gets parts specified into machine builders' designs and sells on uptime and ROI to engineers and plant managers.
 
 AREAS OF EXPERTISE
 New Business Development | Territory Management | Machine Builder Accounts | Product Specification | Value Selling | Industrial Distribution Sales | Key Account Growth | Pipeline and Forecasting | Account Management | Power Transmission | Quotes and Proposals | Hydraulic and Pneumatic Systems | Competitive Interchanges | Plant Floor Troubleshooting | CRM and Activity Logging | Consultative Selling
