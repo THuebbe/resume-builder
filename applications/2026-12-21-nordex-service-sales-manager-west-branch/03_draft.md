@@ -9,24 +9,25 @@ thuebbe08@gmail.com | linkedin.com/in/tobi-huebbe
 COMMERCIAL SALES | PRICING AND PROPOSALS | POWER TRANSMISSION AND FLUID POWER
 
 PROFESSIONAL SUMMARY
-Commercial sales professional with 10 years in outside B2B sales and 15 years with Standard Bearings, an industrial distributor. Grew an Iowa and Illinois territory from under $500,000 to over $3 million, with sales up 35% over the last 12 months, and hit forecast each of the last two years. Sells gearboxes, bearings, couplings and hydraulic components on uptime and ROI to engineers and plant managers, backed by inventory programs and same-day support, and builds the pricing and proposals for larger projects. Based in West Branch, Iowa.
+Commercial sales professional with 10 years in outside B2B sales and 15 years with Standard Bearings, an industrial distributor. Grew an Iowa and Illinois territory from under $500,000 to over $3 million, with sales up 35% over the last 12 months, and hit forecast each of the last two years. Sells gearboxes, bearings, couplings and hydraulic components on uptime and ROI to engineers and plant managers, backed by inventory programs and same-day support. Based in West Branch, Iowa.
 
 AREAS OF EXPERTISE
-Commercial Proposals | Pricing Strategy | Value Selling | Key Account Growth | Closing Deals | Account Retention and Expansion | Vendor-Managed Inventory Programs | Pipeline and Forecasting | Gearbox and Bearing Applications | Hydraulic Components | Industrial Distribution Sales | Competitive Interchanges | Customer Relationships | New Business Development
+Commercial Proposals | Contract and Pricing Negotiation | Value Selling | Key Account Growth | Closing Deals | Account Retention and Expansion | Vendor-Managed Inventory Programs | Pipeline and Forecasting | Gearbox and Bearing Applications | Hydraulic Components | Industrial Distribution Sales | Repair and Rebuild Services | Customer Relationships | New Business Development
 
 CAREER HIGHLIGHTS
 Largest order: Got a vendor to start making a better-designed roll-neck bearing whose failure does less damage; won a $363,000 order, delivered about three months sooner and over $200,000 under the competing price.
 Multi-phase proposal: Surveyed a food plant's bottling line to gather requirements, filled gaps in its prints and built a proposal of just under $500,000, split into four phases across departments; parts of each phase have sold.
-New business: Opened more than 50 of about 73 active accounts, which produce about 75% of sales, plus 6 new accounts over $3,000 each in 2026.
 
 PROFESSIONAL EXPERIENCE
 Outside Sales Representative, Standard Bearings, Davenport, IA | April 2016 – Present
 Run an Iowa and Illinois B2B territory for an industrial distributor, selling parts, programs and installed systems to manufacturing, food, mining and construction-materials plants, machine builders and agricultural cooperatives.
-- Brought vendor-managed fastener inventory to a limestone mine: one department first, two more asked for it, and it now runs as a test in a small division before a larger one.
+- Sell repair and rebuild services for gearboxes, hydraulic cylinders and valves, pumps, motors and clutches alongside new parts.
+- Negotiated blanket orders, purchasing agreements and special pricing for customers.
+- Responded to municipal bids on larger jobs and bid on pricing contracts and capital projects.
+- Led a vendor-managed inventory program at a limestone mine from proposal through install as main contact between vendor and customer; two more departments asked for it.
 - Sold at least six turnkey conveyor systems at $12,000–20,000 each, installed with a millwright crew.
 - Kept a customer from switching gear reducer brands and scrapping multiple gearboxes by tracing the failures to the gearbox configuration, saving them thousands.
 - Take two to three after-hours calls a month and arrange two to three same-day couriers a month to keep customers running.
-- Since Standard Bearings became an authorized Dodge distributor, moved a growing share of gearbox, bearing and coupling sales to Dodge through plant specifications and competitive interchanges.
 - Go-to person for pricing, quoting and sales strategy at the branch; built quoting and itinerary tools other reps use and trained three reps in territory planning and cold calling.
 
 === PAGE 2 ===
@@ -36,7 +37,7 @@ TOBI HUEBBE | PAGE 2 OF 2
 PROFESSIONAL EXPERIENCE, CONTINUED
 Inside Sales Representative, Standard Bearings, Davenport, IA | July 2011 – April 2016
 Quoted, sourced and expedited orders for the outside sales team.
-- Learned the product lines hands-on by working in the warehouse while training on the inside sales desk.
+- Started in the warehouse and on deliveries to learn the products, then moved to inside sales.
 - Covered inside sales and the warehouse at the same time after the warehouse lead retired, handling receiving, shipping and local deliveries until a replacement was hired.
 
 SELECTED PROJECTS

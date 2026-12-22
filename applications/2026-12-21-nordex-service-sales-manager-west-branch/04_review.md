@@ -255,3 +255,4 @@ Note on ATS coverage: even with every truthful fix applied, high-weight coverage
 - 11 and 12 skipped: highlight labels are the shared template, and the customer descriptions are kept as in other runs.
 - 13: re-rendered after the fixes. Page 1 at 96%, page 2 at 84%, no widows. The PDF is pending Tobi's approval.
 - Questions 10 (Q1–Q5) go to Tobi. Check: passes. No truth items are open.
+- 12-21-2026 second pass: Tobi answered the negotiation, VMI, bids and repair questions (F-SALES-25/26/27, F-STORY-14) and corrected F-JOB-02. New bullets were truth-checked separately. The summary's pricing-and-proposals clause was cut as stronger than the fact. Dodge bullet and New business highlight cut to fit. Page 1 at 99%, page 2 at 84%.

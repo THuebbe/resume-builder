@@ -27,9 +27,10 @@ Customers are described by type, never named. Add or change facts via `skills/up
 ## Employment history
 - F-JOB-01 **Outside Sales Representative**, Standard Bearings, Davenport, IA — April 2016 to present. [verified]
 - F-JOB-02 **Inside Sales Representative**, Standard Bearings, Davenport, IA — July 2011 to April 2016.
-  Started in inside sales; worked in the warehouse while learning the products; later full-time
-  inside; covered inside sales and the warehouse together after the warehouse lead retired, until a
-  replacement was hired. [verified — Tobi, 11-24-2026]
+  Order corrected by Tobi 12-21-2026: started in the warehouse and on deliveries to learn the products
+  hands-on, then inside sales, then outside sales (04-2016). Covered inside sales and the warehouse
+  together after the warehouse lead retired, until a replacement was hired. [verified] Never write that
+  he started in inside sales or trained on the desk while in the warehouse.
   Inside sales duties: quoted, sourced and expedited orders for the outside sales team. While covering
   the warehouse: receiving, shipping and local deliveries. [verified — Tobi, 11-25-2026; was in the
   original resume draft but missed when the fact bank was built]
@@ -89,6 +90,17 @@ Customers are described by type, never named. Add or change facts via `skills/up
 - F-SALES-10 Gross margin on his territory: 29.4% (11-2024 to 10-2025), 28.6% (11-2025 to 10-2026); through Q3: 29.9% (2025), 29.1% (2026). [verified — Tobi, 11-25-2026]
   Company average unknown (he guesses 22–25%); never claim "above average."
   Decision 11-25-2026: margin stays off resumes; use it in interviews only.
+- F-SALES-25 Negotiation (Tobi, 12-21-2026): has negotiated multiple blanket orders and purchasing
+  agreements, and special pricing across multiple product categories for customers. [verified] Write
+  "negotiated blanket orders, purchasing agreements and special pricing." "Contract and pricing
+  negotiation" is OK as a tag. Never "long-term service agreements."
+- F-SALES-26 Bids (Tobi, 12-21-2026): has answered a few formal bids, common with municipalities on
+  bigger jobs, and bid on pricing contracts and capital projects. [verified] Write "responded to
+  municipal bids and bid on pricing contracts and capital projects."
+- F-SALES-27 Repair services (Tobi, 12-21-2026): sells lots of repairs and rebuilds: hydraulic
+  cylinders, many gearboxes, pumps, motors, clutches, hydraulic valves and more. [verified] Write
+  "sell repair and rebuild services for gearboxes, hydraulic cylinders and valves, pumps, motors and
+  clutches."
 - F-SALES-24 Forecast accuracy (Tobi, 12-20-2026): finished both of the last two years right at his own
   forecast. How goals worked: he forecast his territory, reviewed it with management, and bonus goals
   were set from it in 4 tiers; 100% of forecast was the lowest tier. Starting 2026 that bonus was
@@ -366,7 +378,9 @@ Customers are described by type, never named. Add or change facts via `skills/up
 
 - **F-STORY-14 Vendor-managed fastener inventory** (limestone mining). Set up in one department;
   two more departments have asked for it; now running in a small division as a test before a larger
-  one. [verified]
+  one. [verified] Tobi led it (proposal, install and execution) as the main point of contact for all sides;
+  still mediates between the vendor and the end user and manages expectations on both. [verified —
+  Tobi, 12-21-2026] Write "led … from proposal through install"; "main contact between vendor and customer."
 
 - **F-STORY-15 Washdown hose compliance** (food plant). Replaced a hose that wasn't FDA-rated with a
   compliant assembly that cost less. [verified]
