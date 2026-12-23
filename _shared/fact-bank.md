@@ -20,7 +20,8 @@ Customers are described by type, never named. Add or change facts via `skills/up
 ---
 
 ## Contact
-- F-CON-01 Tobi Huebbe · West Branch, IA 52358 · 319-499-2608 · thuebbe08@gmail.com ·
+- F-CON-01 Tobi Huebbe · West Branch, IA 52358 · 319-499-2608 · thuebbe08@gmail.com
+  Drive to Cedar Rapids: 35–45 minutes (Tobi, 12-22-2026).
   linkedin.com/in/tobi-huebbe [verified]
 - F-CON-02 Alternate email thuebbe.coding@gmail.com — not used on resumes. [verified]
 
@@ -140,6 +141,8 @@ Customers are described by type, never named. Add or change facts via `skills/up
 - F-MKT-02 Also west central Illinois and a couple of accounts in the north Chicago suburbs. Sells into both Iowa and Illinois. [verified — Tobi, 12-07-2026] Write "Iowa and Illinois territory."
 - F-MKT-03 Industries served: food processing, steel mills (more than one), mines and quarries,
   municipalities, fabricators. [verified]
+  Also water and wastewater (Tobi, 12-22-2026): plants with wastewater departments, municipal wastewater
+  facilities, and one or two water plants. Write "water and wastewater."
 - F-MKT-04 Also: recycling/scrap, container manufacturing, gypsum, closures/caps, construction materials. [verified — from stories]
 - F-MKT-05 Also (Tobi, 12-08-2026): a national retailer's distribution center buys occasionally; several
   food plants with cold storage areas; big plants with large warehouses; an automotive sealing-parts
@@ -486,6 +489,12 @@ Customers are described by type, never named. Add or change facts via `skills/up
   inside sales rep, who then trained the next, with Tobi overseeing the process. Mentors two newer
   outside reps (F-LEAD-02). Leadership is in his role, not his title. [verified] Write "mentored reps
   for 10 years"; never a leadership title or direct reports.
+- F-LEAD-16 Training chain (Tobi, 12-22-2026): trained Scott (inside sales). Scott trained Sam, with Tobi
+  helping when needed, then trained Ricky with no help needed. When Sam moved to outside sales, Tobi
+  trained him there. Also mentored Ivan (another branch) and gave Jacob (another branch) a one-time
+  session. Names stay out of resumes. Write "trained an inside sales rep who went on to train the next
+  two; trained a rep moving to outside sales; mentored outside reps at other branches." F-LEAD-01's
+  "three reps" overlaps these people, so don't add the counts together.
 - F-BRANCH-01 Davenport branch (Tobi, 12-22-2026): grew from a 3-person branch to 6 people while he was
   its informal sales lead; it now brings in over $1M in gross profit a year. He believes his leadership
   helped drive that growth. That the branch once ran in the red is his assumption, so never claim it.

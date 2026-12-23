@@ -354,3 +354,4 @@ Other:
 - Fix 15 skipped (space). The application-engineers bullet was cut so page 1 fits.
 - Questions to Tobi: drive time; whether the three trained reps overlap the mentoring examples; current water/wastewater sales (dropped "water" from the letter until he answers).
 - Render: resume page 1 at 98%, page 2 at 84%; letter fits one page; no widows. Check: passes.
+- 12-22-2026: Tobi answered all three questions (F-LEAD-16 training chain, water/wastewater under F-MKT-03, drive time under F-CON-01). Mentoring bullet and letter paragraph 2 reworded so the people aren't counted twice; water and wastewater added; drive time set at 35–45 minutes.

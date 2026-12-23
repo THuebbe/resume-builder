@@ -21,9 +21,9 @@ Largest order: Got a vendor to start making a better-designed roll-neck bearing 
 
 PROFESSIONAL EXPERIENCE
 Outside Sales Representative, Standard Bearings, Davenport, IA | April 2016 – Present
-Run a Midwest B2B territory in Iowa and Illinois for an industrial distributor, selling parts, repairs, programs and installed systems to manufacturing, food, mining, metals and construction-materials plants, machine builders and agricultural cooperatives.
+Run a Midwest B2B territory in Iowa and Illinois for an industrial distributor, selling parts, repairs, programs and installed systems to manufacturing, food, mining, metals, water and wastewater, and construction-materials plants, machine builders and agricultural cooperatives.
 - Sell on uptime and ROI to engineers and plant managers.
-- Mentored reps for 10 years: trained an inside sales rep, then oversaw that rep training the next; mentor two newer outside reps; trained three reps in territory planning and cold calling.
+- Mentored reps for 10 years: trained an inside sales rep who went on to train the next two, trained a rep moving into outside sales, and mentored outside reps at other branches.
 - Built the quoting and itinerary tools other reps use. Wrote a coaching newsletter for newer reps, approved by management for 2027, and built an AI sales role-play practice tool (Copilot and Claude versions).
 - Negotiate blanket orders, purchasing agreements and special pricing; responded to municipal bids and bid on pricing contracts and capital projects.
 - Sold at least six turnkey conveyor systems at $12,000–20,000 each, installed with a millwright crew; sell repair and rebuild services alongside new parts.
