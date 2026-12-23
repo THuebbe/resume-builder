@@ -482,6 +482,15 @@ Customers are described by type, never named. Add or change facts via `skills/up
 - F-LEAD-10 Built an AI sales role-play practice tool in two versions, Microsoft Copilot and Claude.
   [verified — Tobi, 12-18-2026] Not yet piloted with other reps. Write "built an AI sales role-play
   practice tool (Copilot and Claude versions)." Never "rolled out," "adopted" or "used by the team."
+- F-LEAD-15 Mentoring (Tobi, 12-22-2026): has mentored reps for about 10 years. Trained and mentored one
+  inside sales rep, who then trained the next, with Tobi overseeing the process. Mentors two newer
+  outside reps (F-LEAD-02). Leadership is in his role, not his title. [verified] Write "mentored reps
+  for 10 years"; never a leadership title or direct reports.
+- F-BRANCH-01 Davenport branch (Tobi, 12-22-2026): grew from a 3-person branch to 6 people while he was
+  its informal sales lead; it now brings in over $1M in gross profit a year. He believes his leadership
+  helped drive that growth. That the branch once ran in the red is his assumption, so never claim it.
+  [verified] Write "helped grow the branch from 3 to 6 people." The branch GP figure is company data:
+  use it only with Tobi's OK.
 - F-LEAD-11 Product training for coworkers: has trained at least four coworkers across "a little bit of
   everything we sell." [verified — Tobi, 12-19-2026] Write "trained at least four coworkers on the
   product lines"; separate from the sales-skills training in F-LEAD-01 (don't add the counts).
