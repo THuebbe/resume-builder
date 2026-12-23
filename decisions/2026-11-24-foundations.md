@@ -45,3 +45,7 @@ Tobi: bold claims are fine if backable. Writers may propose claims beyond the fa
 GAF blind review flagged "over $3 million" against the fact bank's "about $3 million." The figure is
 $3,035,262, and Tobi picked "over $3 million" himself in the Henkel letter (12-15-2026). Fact bank now
 allows either wording.
+
+## 12-22-2026 — PDF file names
+Tobi asked that final files be named "{Company} - Tobi Huebbe Resume" and "{Company} - Tobi Huebbe
+Cover Letter." The rule lives in stages/05_render/CONTEXT.md. Older runs keep their old names.

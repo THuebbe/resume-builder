@@ -13,6 +13,12 @@
 
 ## Output
 `applications/<run>/05_render/` with page1/page2 sources, the final PDF, and `notes.md`
+
+File names (Tobi, 12-22-2026; applies from the GAF/Loenbro era on, older runs keep their names):
+- Resume: `{Company} - Tobi Huebbe Resume.pdf` (e.g. `Loenbro - Tobi Huebbe Resume.pdf`)
+- Cover letter: `{Company} - Tobi Huebbe Cover Letter.pdf`
+- {Company} is the hiring company's plain name; for a second role at the same company add the role
+  in parentheses, e.g. `Nordex (WTG Sales) - Tobi Huebbe Resume.pdf`.
 (export check results, ATS checker result, date sent, where sent).
 
 ## Check
