@@ -486,8 +486,11 @@ Customers are described by type, never named. Add or change facts via `skills/up
   far. [verified — Tobi, 12-07-2026] Resume-safe: "helped peers adopt AI sales role-play training."
   Not: "led," "designed the program," or "trained reps with AI" (not yet).
 - F-LEAD-10 Built an AI sales role-play practice tool in two versions, Microsoft Copilot and Claude.
-  [verified — Tobi, 12-18-2026] Not yet piloted with other reps. Write "built an AI sales role-play
-  practice tool (Copilot and Claude versions)." Never "rolled out," "adopted" or "used by the team."
+  [verified — Tobi, 12-18-2026] Write "built an AI sales role-play practice tool (Copilot and Claude
+  versions)." Never "rolled out," "adopted" or "used by the team."
+  Update (Tobi, 12-23-2026): tested the Copilot version himself and shared it with two newer reps,
+  showing one how it works. Adoption unknown. Safe now: "built … and shared it with newer reps."
+  Upgrade the wording only after Tobi confirms they actually use it.
 - F-LEAD-15 Mentoring (Tobi, 12-22-2026): has mentored reps for about 10 years. Trained and mentored one
   inside sales rep, who then trained the next, with Tobi overseeing the process. Mentors two newer
   outside reps (F-LEAD-02). Leadership is in his role, not his title. [verified] Write "mentored reps
