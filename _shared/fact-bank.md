@@ -220,6 +220,9 @@ Customers are described by type, never named. Add or change facts via `skills/up
   switches, and likely other items not yet named (Tobi, 12-20-2026). [verified] With F-STORY-05
   (encoder) and F-STORY-23 (Schmersal interlocks), may write "proximity sensors, limit switches,
   safety interlocks and encoders."
+  Has sold a handful of Turck and Mencom cables (cordsets) (Tobi, 12-23-2026). Wiring knowledge comes from
+  PLC self-study and some electrical work, not professional cable application work. Never claim
+  "wire and cable expertise."
 - F-TECH-05 Chillers: "maybe indirectly." [confirm — do not claim until he names what he supplied]
 - F-TECH-06 Electrical connectors, wire and cable, relays. [confirm — no evidence; treated as a gap]
 
