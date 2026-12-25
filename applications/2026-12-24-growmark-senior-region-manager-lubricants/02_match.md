@@ -31,7 +31,10 @@ Strongest: distributor insider + business development numbers; ag cooperatives; 
 5. Co-ops: does one of your co-op customers run FS-brand lubricants; OK to mention in a cover letter?
 6. Fleets: any fleet or haul-truck accounts?
 
-Answers: pending.
+Answers:
+- 12-25-2026, partial on Q1: sells single-point automatic lubricators, more often than condition
+  monitoring, as the preventive maintenance solution (F-TECH-19). Also sells condition-monitoring
+  sensors (F-TECH-18). Rest of Q1 (greases/oils, brands, frequency) and Q2–Q6: pending.
 
 ## Selection
 Pending answers.

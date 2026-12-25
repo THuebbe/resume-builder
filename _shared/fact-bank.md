@@ -215,6 +215,19 @@ Customers are described by type, never named. Add or change facts via `skills/up
   and coupling business to Dodge, and keeps accelerating it. Dodge's rep told him at their last meeting
   that the branch is up significantly and he's very happy with its performance. No dollar figures yet.
   [verified — Tobi, 12-04-2026] Write "moved a growing share … to Dodge"; never quote the rep or a percent.
+- F-TECH-18 Condition monitoring (Tobi, 12-25-2026): Standard Bearings sells condition monitoring; Tobi
+  has been trained on several models and has sold a few sensor nodes. [verified] Write "trained on
+  several condition-monitoring systems and sold monitoring sensors." Brands not given. Never "condition
+  monitoring specialist," program results, or a count of installs.
+- F-TECH-19 Single-point automatic lubricators (Tobi, 12-25-2026): much more common for him than condition
+  monitoring; has sold more of them, positioned as the preventive maintenance solution. [verified]
+  Write "sell single-point automatic lubricators as a preventive maintenance solution." No count or brands yet.
+- F-STORY-26 Vibration table monitoring (Tobi, 12-25-2026): planned vibration monitoring on a concrete
+  plant's vibration table; the customer's corporate office didn't want to invest, even though "we proved
+  it would have saved their machinery a lot of wear and tear." [verified for the plan and the decline]
+  How it was proven (trial, readings, estimate) [confirm]. Until then write "proposed vibration monitoring
+  for a concrete plant's vibration table and made the case for less machine wear; corporate declined to
+  fund it." Never "proved" or a savings figure until he explains.
 - F-TECH-10 Motion controllers / servos. [confirm — asked 11-25-2026, not answered]
 - F-TECH-15 Sensing and controls: has specified Telco proximity sensors and several brands of limit
   switches, and likely other items not yet named (Tobi, 12-20-2026). [verified] With F-STORY-05
