@@ -228,6 +228,23 @@ Customers are described by type, never named. Add or change facts via `skills/up
   How it was proven (trial, readings, estimate) [confirm]. Until then write "proposed vibration monitoring
   for a concrete plant's vibration table and made the case for less machine wear; corporate declined to
   fund it." Never "proved" or a savings figure until he explains.
+- F-TECH-20 Lubricants (Tobi, 12-25-2026): regularly sells greases, gear oils, hydraulic oil, food-grade
+  (H1) lubricants, chain lube and single-point lubricators. Brands: Lubriplate, Kimball Midwest, Klüber,
+  Dowsil "and probably others." [verified] Write "regularly sell greases, gear oils, hydraulic oils,
+  food-grade (H1) and chain lubricants." No volume or dollar figure.
+- F-STORY-27 Lubrication fixes (Tobi, 12-25-2026), "multiple times": specified a solid-lube bearing where
+  grease was getting washed out; installed a chain greaser on a squeaky, dry chain; has done SKU
+  consolidation. [verified] The solid-lube case may overlap F-STORY-19 (Dodge solid-lube washdown
+  bearings). SKU consolidation scope (lubricant SKUs? at how many customers?) [confirm]; until then write
+  "consolidated SKUs" only next to lubricant work, never a count or savings.
+- F-STORY-28 Lube storage/dispensing setups (Tobi, 12-25-2026): planned a lubrication setup a couple of
+  times; one stalled because of churn, he doesn't remember why the other didn't go ahead. [verified]
+  Interview only; never claim an installed lube room or bulk program.
+- F-MKT-08 Fleets (Tobi, 12-25-2026): a city's municipal fleet, and some equipment rental companies that
+  repair their own fleets. [verified] Write "a municipal fleet and equipment rental repair shops." What he
+  sells them isn't stated beyond F-TECH-17 (hose for mobile equipment); don't claim lubricant sales to fleets.
+- F-MKT-09 Co-op lubricant brand: unknown whether his co-op customers run FS-brand lubricants. Tobi:
+  keep it vague (12-25-2026). Never name the co-ops or claim a GROWMARK connection.
 - F-TECH-10 Motion controllers / servos. [confirm — asked 11-25-2026, not answered]
 - F-TECH-15 Sensing and controls: has specified Telco proximity sensors and several brands of limit
   switches, and likely other items not yet named (Tobi, 12-20-2026). [verified] With F-STORY-05
@@ -443,7 +460,8 @@ Customers are described by type, never named. Add or change facts via `skills/up
   interchanged other brands to Dodge; currently converting a section of a food plant to Dodge's
   solid-lube washdown bearings (in progress — write "converting," not "converted"). [verified — Tobi, 12-04-2026]
 - **F-STORY-18 Lubricant consolidation** (food plant). Working to consolidate and source their
-  lubricants. [confirm — status and result]
+  lubricants. Survey scheduled for 01-14-2027 (Tobi, 12-25-2026). [verified — in progress, no result]
+  Write "working to consolidate a food plant's lubricants; survey scheduled for January 2027."
 
 ## Building tools and process
 - F-BUILD-01 Bucket elevator sizing workbook (Excel) with validation flags and a method tab;

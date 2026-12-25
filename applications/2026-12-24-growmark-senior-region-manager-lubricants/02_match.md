@@ -31,10 +31,21 @@ Strongest: distributor insider + business development numbers; ag cooperatives; 
 5. Co-ops: does one of your co-op customers run FS-brand lubricants; OK to mention in a cover letter?
 6. Fleets: any fleet or haul-truck accounts?
 
-Answers:
-- 12-25-2026, partial on Q1: sells single-point automatic lubricators, more often than condition
-  monitoring, as the preventive maintenance solution (F-TECH-19). Also sells condition-monitoring
-  sensors (F-TECH-18). Rest of Q1 (greases/oils, brands, frequency) and Q2–Q6: pending.
+Answers (12-25-2026), logged in the fact bank:
+1. All of the above, regularly; Lubriplate, Kimball Midwest, Klüber, Dowsil and others → F-TECH-20 (plus F-TECH-19 lubricators).
+2. Food-plant lube survey scheduled 01-14-2027 → F-STORY-18 now verified, in progress.
+3. Multiple: solid-lube bearing where grease washed out; chain greaser on dry chain; SKU consolidation → F-STORY-27.
+4. Planned lube setups twice, neither went ahead → F-STORY-28 (interview only).
+5. Unknown; keep vague → F-MKT-09.
+6. A municipal fleet and equipment rental repair shops → F-MKT-08.
+Re-grades: Lubricant SME/troubleshooting Weak → Partial-Strong (F-TECH-20, F-STORY-27); greases/coolants/filtration Partial → Strong
+on greases (F-TECH-20, F-TECH-16); fleets Weak → Partial (F-MKT-08); bulk stays Missing (F-STORY-28 interview only).
 
 ## Selection
-Pending answers.
+- Title: "Technical Sales | Industrial Lubricants and Distribution" (F-TECH-20, F-JOB-01)
+- Highlights: new business (F-SALES-15); multi-plant growth (F-SALES-16, F-SALES-17); reducer reliability (F-STORY-03).
+- Job 1 bullets: lubricant lines (F-TECH-20, F-TECH-19); lube fixes (F-STORY-27); food-plant consolidation (F-STORY-18);
+  co-ops and fleets (F-MKT-06, F-MKT-08); VMI liaison (F-STORY-14); training customers and coworkers (F-LEAD-12, F-LEAD-11);
+  retention (F-STORY-25); branch + mentoring + Field Notes (F-LEAD-06, F-LEAD-15, F-LEAD-04).
+- Projects: bucket elevator (F-STORY-01); belt standardization (F-STORY-04 base facts only); storeroom surveys (F-STORY-16).
+- Skills: lubricants row first; filters in fluid power (F-TECH-16).
