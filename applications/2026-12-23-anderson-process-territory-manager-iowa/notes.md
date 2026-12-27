@@ -17,3 +17,6 @@
 - Repair turnaround with no Iowa branch; share of skid/project business.
 - Path to regional sales manager; Iowa location plans.
 - Non-compete: check Tobi's own agreement with Weimer before the Max interview.
+
+## 12-26-2026
+- Tobi will message Braeden Monday 12-28-2026: thank-you plus his availability for the Max interview.
