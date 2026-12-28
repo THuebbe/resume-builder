@@ -49,3 +49,9 @@ reviewed: 11-24-2026. Used by `skills/go-no-go.md`.
 
 ## Not targeting
 - Internal Weimer/Standard Bearings openings through the public posting (those go through Paul).
+
+## Risk rule (Tobi, 12-27-2026)
+- A job change is already a risk during the settling-in period. Unfamiliar work is fine, but don't stack it
+  on an unstable employer. Test three things: new field or product, company stability (startup, brand-new
+  practice, venture-backed), and pay mix (mostly commission, long ramp). One unknown is OK; two or more is a
+  no-go or a deliberate exception Tobi makes himself. First applied: passed on Hagerman's new VDC practice.
